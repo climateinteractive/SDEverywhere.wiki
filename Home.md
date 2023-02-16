@@ -8,5 +8,5 @@
 
 ## Documentation for contributors
 
-* [[Architecture Guide]]
+* [[Transpiler Architecture]]
 * [[Sample Models]]
