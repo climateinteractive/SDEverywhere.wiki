@@ -2,6 +2,8 @@ The following table lists the Vensim functions that are currently supported by S
 
 If you have a model that uses a function that is not currently supported, contributions are welcome!  Consult with the maintainers on the SDEverywhere [discussion board](https://github.com/climateinteractive/SDEverywhere/discussions) for assistance.
 
+Refer to the [[Sample Models]] page for more details on sample models included in this repository that are used to validate SDEverywhere's handling of these functions.
+
 | Function | Notes |
 | -------- | ----- |
 | [ABS](https://www.vensim.com/documentation/fn_abs.html)
