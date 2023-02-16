@@ -41,13 +41,13 @@ A second pass through the parse tree with the `EquationReader` class analyzes th
 
 SDEverywhere is now ready to generate code with the `CodeGen` module and `EquationGen` class.
 
-<img src="notes/Code-Generation-Diagram.png" alt="Code generation diagram" style="width: 284px"/>
+<img width="300px" src="https://user-images.githubusercontent.com/438425/219483912-202a86ca-ebcc-463b-ab48-5dff0b05074f.png" alt="Code generation diagram"/>
 
 ### The generated model and the run loop
 
 Each section of a complete model program in C is written in sequence. The decl section declares C variables, including arrays of the proper size. The init section initializes constant variables and evaluates levels and the auxiliary variables necessary to evaluate them. The eval section is the main run loop. It evaluates aux variables and then outputs the state. The time is advanced to the next time step. Levels are evaluated next, and then the loop is finished. The input/output section has the code that sends output variable values to the output channel and optionally sets input values when the program starts.
 
-<img src="notes/Run-Loop-Diagram.png" alt="Run loop diagram" style="width: 285px"/>
+<img width="300px" src="https://user-images.githubusercontent.com/438425/219483968-f61ecf9f-1be3-41fc-a283-1261b0c80081.png" alt="Run loop diagram"/>
 
 ### The Variable object
 
@@ -73,7 +73,7 @@ Lookups may occur as function arguments as well as variables in their own right.
 
 In SDEverywhere, most of the work is accomplished by visitor classes that walk the parse tree.
 
-<img src="notes/Visitor-Classes-Diagram.png" alt="SDEverywhere Visitor Classes" style="width: 708px"/>
+<img width="700" src="https://user-images.githubusercontent.com/438425/219484003-9be8c274-f509-4f78-bd17-1faded2f695e.png" alt="SDEverywhere Visitor Classes"/>
 
 `ParseTreeVisitor` is the visitor base class in the ANTLR runtime.
 
