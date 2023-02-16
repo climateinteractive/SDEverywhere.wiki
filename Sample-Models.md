@@ -3,7 +3,7 @@ These models can be used to exercise the SDEverywhere transpiler and to verify t
 
 ## Running the tests
 
-There is a test runner script in `tests/modeltests`.
+There is a test runner script in [tests/modeltests](https://github.com/climateinteractive/SDEverywhere/blob/main/tests/modeltests).
 For each model in the `models` directory, it:
 * uses `sde` to generate a C version of the model
 * compiles the C model to a native executable
