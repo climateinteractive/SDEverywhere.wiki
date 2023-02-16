@@ -21,7 +21,7 @@ To test a single model:
 
 ```sh
 cd SDEverywhere
-pnpm test:c-int <modelname>
+pnpm test:c-int {modelname}
 ```
   located in the `models` directory in a folder with the base name of the `.mdl` file. The C code will be written with the same base name in the `build` directory.
 
