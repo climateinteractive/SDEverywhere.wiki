@@ -1,6 +1,8 @@
 The SDEverywhere repository has a [models](https://github.com/climateinteractive/SDEverywhere/tree/main/models) directory that contains many sample Vensim models.
 These models can be used to exercise the SDEverywhere transpiler and to verify that it produces results that are functionally equivalent to what Vensim produces.
 
+Refer to the [[Supported Vensim Functions]] page for the full list of Vensim functions that are currently supported in SDEverywhere.
+
 ## Running the tests
 
 There is a test runner script in [tests/modeltests](https://github.com/climateinteractive/SDEverywhere/blob/main/tests/modeltests).
