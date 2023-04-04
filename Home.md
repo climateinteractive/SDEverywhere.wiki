@@ -8,6 +8,7 @@
 
 ## Documentation for contributors
 
+* [[Contributor Guide]]
 * [[Transpiler Architecture]]
 * [[Sample Models]]
 * [[Debugging Tips]]
