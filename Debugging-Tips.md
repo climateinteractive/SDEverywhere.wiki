@@ -1,4 +1,4 @@
-TODO: This page was migrated from the old README and may not be accurate.  Edits are welcome!
+NOTE: This page was migrated from the old README and may not be accurate.  Edits are welcome!
 
 If you are using Atom, you can run the Chrome debugger inside Atom using the [Atom IDE](https://ide.atom.io/).
 
