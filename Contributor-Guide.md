@@ -91,7 +91,7 @@ If you have the time and ability to propose a fix or new feature:
 1. Once you are satisfied with your changes, [create a pull request](https://github.com/climateinteractive/SDEverywhere/pulls).
 
 All bug fixes and new features must be accompanied by an automated test that verifies your changes, i.e., one or more of the following:
-* a Vensim / C-level "model test" ([example](https://github.com/climateinteractive/SDEverywhere/tree/main/models/elmcount))
+* a Vensim / C-level "model test" ([example](https://github.com/climateinteractive/SDEverywhere/tree/main/models/elmcount), also refer to [[Sample Models]] page)
 * a JS-level unit test ([example](https://github.com/climateinteractive/SDEverywhere/blob/main/packages/runtime/src/model-runner/outputs.spec.ts))
 * a JS-level integration test ([example](https://github.com/climateinteractive/SDEverywhere/tree/main/tests/integration/saveper))
 
