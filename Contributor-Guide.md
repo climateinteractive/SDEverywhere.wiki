@@ -76,3 +76,23 @@ To run all model tests with pnpm:
 ```sh
 pnpm test:c-int
 ```
+
+## Contributing a change
+
+If you find a bug in one of the SDEverywhere packages, or want to propose a new feature, please [check for an existing issue](https://github.com/climateinteractive/SDEverywhere/issues), and if none found, [file a new issue](https://github.com/climateinteractive/SDEverywhere/issues/new).
+
+_Pull requests are very much welcome!_
+
+If you have the time and ability to propose a fix or new feature:
+1. Create a fork of the SDEverywhere repo.
+1. Create a test case that fails (without your fix).
+1. Implement your fixes/feature.
+1. Verify that your test case and all other tests are passing (`pnpm test`).
+1. Once you are satisfied with your changes, [create a pull request](https://github.com/climateinteractive/SDEverywhere/pulls).
+
+All bug fixes and new features must be accompanied by an automated test that verifies your changes, i.e., one or more of the following:
+* a Vensim / C-level "model test" ([example](https://github.com/climateinteractive/SDEverywhere/tree/main/models/elmcount))
+* a JS-level unit test ([example](https://github.com/climateinteractive/SDEverywhere/blob/main/packages/runtime/src/model-runner/outputs.spec.ts))
+* a JS-level integration test ([example](https://github.com/climateinteractive/SDEverywhere/tree/main/tests/integration/saveper))
+
+If you need help preparing a test case, please get in touch on the [discussion board](https://github.com/climateinteractive/SDEverywhere/discussions).
