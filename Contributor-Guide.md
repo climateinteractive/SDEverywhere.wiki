@@ -71,7 +71,12 @@ If you need to run SDEverywhere in a debugger, use the instructions in the [[Deb
 
 If you cloned the GitHub repo, you can test your installation by building and running the models in the `models` directory, and then comparing SDEverywhere output to Vensim output. Each model has its own directory under `models` with the same name as the model.
 
-To run all model tests with pnpm:
+Before running the tests for the first time, it is necessary to build all packages in the repo (primarily because the `compile` and `cli` packages depend on the `build` package):
+```sh
+pnpm build
+```
+
+To run all model tests:
 
 ```sh
 pnpm test:c-int
