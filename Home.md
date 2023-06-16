@@ -3,6 +3,7 @@
 ## Documentation for users
 
 * [[Creating a Web Application]]
+* [[Integrating a Model into a Native Application]]
 * [[Testing Your Model with model-check]]
 * [[Supported Vensim Functions]]
 
