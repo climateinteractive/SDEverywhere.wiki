@@ -23,7 +23,7 @@ Refer to the [[Sample Models]] page for more details on sample models included i
 | [GET DIRECT CONSTANTS](https://www.vensim.com/documentation/fn_get_direct_constants.html)
 | [GET DIRECT DATA](https://www.vensim.com/documentation/fn_get_direct_data.html)
 | [GET DIRECT LOOKUPS](https://www.vensim.com/documentation/fn_get_direct_lookups.html)
-| [GET DIRECT SUBSCRIPT](https://www.vensim.com/documentation/fn_get_direct_subscript.html)
+| [GET DIRECT SUBSCRIPT](https://www.vensim.com/documentation/fn_get_direct_subscript.html) | Currently only `csv` files are supported for this function (no `xls[x]` support yet).
 | [IF THEN ELSE](https://www.vensim.com/documentation/fn_if_then_else.html)
 | [INITIAL](https://www.vensim.com/documentation/fn_initial.html)
 | [INTEG](https://www.vensim.com/documentation/fn_integ.html)
