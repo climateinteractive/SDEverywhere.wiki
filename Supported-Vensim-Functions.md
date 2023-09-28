@@ -18,7 +18,7 @@ Refer to the [[Sample Models]] page for more details on sample models included i
 | [DEPRECIATE STRAIGHTLINE](https://www.vensim.com/documentation/fn_depreciate_straightline.html) | The `fisc` (fiscal period) argument is [not currently supported](https://github.com/climateinteractive/SDEverywhere/pull/264).
 | [ELMCOUNT](https://www.vensim.com/documentation/fn_elmcount.html)
 | [EXP](https://www.vensim.com/documentation/fn_exp.html)
-| [GAME](https://www.vensim.com/documentation/fn_game.html)
+| [GAME](https://www.vensim.com/documentation/fn_game.html) | This is currently implemented as a no-op (it returns the input value).<br/>If you would like to help add support for a "game mode" in SDEverywhere, please get in touch.
 | [GET DATA BETWEEN TIMES](https://www.vensim.com/documentation/fn_get_data_between_times.html)
 | [GET DIRECT CONSTANTS](https://www.vensim.com/documentation/fn_get_direct_constants.html)
 | [GET DIRECT DATA](https://www.vensim.com/documentation/fn_get_direct_data.html)
