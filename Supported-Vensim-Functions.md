@@ -19,6 +19,7 @@ Refer to the [[Sample Models]] page for more details on sample models included i
 | [ELMCOUNT](https://www.vensim.com/documentation/fn_elmcount.html)
 | [EXP](https://www.vensim.com/documentation/fn_exp.html)
 | [GAME](https://www.vensim.com/documentation/fn_game.html) | This is currently implemented as a no-op (it returns the input value).<br/>If you would like to help add support for a "game mode" in SDEverywhere, please get in touch.
+| [GAMMA LN](https://www.vensim.com/documentation/fn_gamma_ln.html)
 | [GET DATA BETWEEN TIMES](https://www.vensim.com/documentation/fn_get_data_between_times.html)
 | [GET DIRECT CONSTANTS](https://www.vensim.com/documentation/fn_get_direct_constants.html)
 | [GET DIRECT DATA](https://www.vensim.com/documentation/fn_get_direct_data.html)
@@ -50,7 +51,7 @@ Refer to the [[Sample Models]] page for more details on sample models included i
 | [STEP](https://www.vensim.com/documentation/fn_step.html)
 | [TREND](https://www.vensim.com/documentation/fn_trend.html)
 | [VECTOR ELM MAP](https://www.vensim.com/documentation/fn_vector_elm_map.html)
-| [VECTOR SELECT](https://www.vensim.com/documentation/fn_vector_select.html)
+| [VECTOR SELECT](https://www.vensim.com/documentation/fn_vector_select.html) | Currently the only supported `numerical_action` values are 0 (sum) and 3 (max).
 | [VECTOR SORT ORDER](https://www.vensim.com/documentation/fn_vector_sort_order.html)
 | [VMAX](https://www.vensim.com/documentation/fn_vmax.html)
 | [VMIN](https://www.vensim.com/documentation/fn_vmin.html)
