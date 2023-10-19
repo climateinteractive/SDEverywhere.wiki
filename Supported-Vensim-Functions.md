@@ -32,6 +32,7 @@ Refer to the [[Sample Models]] page for more details on sample models included i
 | [LN](https://www.vensim.com/documentation/fn_ln.html)
 | [LOOKUP BACKWARD](https://www.vensim.com/documentation/fn_lookup_backward.html)
 | [LOOKUP FORWARD](https://www.vensim.com/documentation/fn_lookup_forward.html)
+| [LOOKUP INVERT](https://www.vensim.com/documentation/fn_lookup_invert.html)
 | [MAX](https://www.vensim.com/documentation/fn_max.html)
 | [MIN](https://www.vensim.com/documentation/fn_min.html)
 | [MODULO](https://www.vensim.com/documentation/fn_modulo.html)
