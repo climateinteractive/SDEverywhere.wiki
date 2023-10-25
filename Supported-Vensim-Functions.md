@@ -9,6 +9,9 @@ Refer to the [[Sample Models]] page for more details on sample models included i
 | [ABS](https://www.vensim.com/documentation/fn_abs.html)
 | [ACTIVE INITIAL](https://www.vensim.com/documentation/fn_active_initial.html)
 | [ALLOCATE AVAILABLE](https://www.vensim.com/documentation/fn_allocate_available.html)
+| [ARCCOS](https://www.vensim.com/documentation/fn_arccos.html)
+| [ARCSIN](https://www.vensim.com/documentation/fn_arcsin.html)
+| [ARCTAN](https://www.vensim.com/documentation/fn_arctan.html)
 | [COS](https://www.vensim.com/documentation/fn_cos.html)
 | [DELAY1](https://www.vensim.com/documentation/fn_delay1.html)
 | [DELAY1I](https://www.vensim.com/documentation/fn_delay1.html)
@@ -50,6 +53,7 @@ Refer to the [[Sample Models]] page for more details on sample models included i
 | [SMOOTH3I](https://www.vensim.com/documentation/fn_smooth3.html)
 | [SQRT](https://www.vensim.com/documentation/fn_sqrt.html)
 | [STEP](https://www.vensim.com/documentation/fn_step.html)
+| [TAN](https://www.vensim.com/documentation/fn_tan.html)
 | [TREND](https://www.vensim.com/documentation/fn_trend.html)
 | [VECTOR ELM MAP](https://www.vensim.com/documentation/fn_vector_elm_map.html)
 | [VECTOR SELECT](https://www.vensim.com/documentation/fn_vector_select.html) | Currently the only supported `numerical_action` values are 0 (sum) and 3 (max).
