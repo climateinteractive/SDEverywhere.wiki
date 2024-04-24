@@ -226,6 +226,10 @@ During this phase, the variable type (`varType`) for each `Variable` instance is
 Function call arguments are validated to make sure the number and format of the arguments match what is expected by the functions (as specified by the Vensim documentation, in the case of Vensim models).
 For complex function calls, this phase may store additional metadata in the `Variable` object that prepares that variable for the code generation phase.
 
+This phase will throw an error if it encounters inconsistencies, such as variable dependencies that cannot be resolved (unknown variable references) or unresolved data variables (for which the data cannot be found in the associated external data files).
+
+At the completion of this phase, if everything is valid, the `Variable` objects are considered fully resolved and ready to be passed to the code generation phase.
+
 ### Detail: `readEquations`
 
 When `readEquation` finds lookup syntax on the RHS, it creates a lookup variable by setting the points, optional range, and variable type in the `Variable`.
@@ -270,10 +274,6 @@ In this case, the generated model will include:
 - `z` (because it is a declared "output")
 
 The generated model will not include `w` because it is not referenced in the dependency tree.
-
-This phase will throw an error if it encounters inconsistencies, such as variable dependencies that cannot be resolved (unknown variable references) or unresolved data variables (for which the data cannot be found in the associated external data files).
-
-At the completion of this phase, if everything is valid, the `Variable` objects are considered fully resolved and ready to be passed to the code generation phase.
 
 ## Phase 5: Generate Code
 
