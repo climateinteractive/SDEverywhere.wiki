@@ -39,8 +39,8 @@ graph TB;
     input-->compiler
     compiler-->output
 
-    style input fill:green
-    style output fill:blue
+    style input stroke:none,fill:green,color:white
+    style output stroke:none,fill:royalblue,color:white
 ```
 
 ### Medium level view
@@ -64,8 +64,8 @@ graph TB;
     compiler-->output_c
     compiler-->output_js
 
-    classDef input fill:green
-    classDef output fill:blue
+    classDef input stroke:none,fill:green,color:white
+    classDef output stroke:none,fill:royalblue,color:white
 
     class input_mdl,input_data,input_spec input
     class output_c,output_js output
@@ -101,9 +101,9 @@ graph TB;
     intermediate_model2-->generator
     generator-->output_c
 
-    classDef input fill:green
-    classDef intermediate fill:crimson
-    classDef output fill:blue
+    classDef input stroke:none,fill:green,color:white
+    classDef intermediate stroke:none,fill:orangered,color:white
+    classDef output stroke:none,fill:royalblue,color:white
 
     class input_mdl input
     class intermediate_mdl,intermediate_ast,intermediate_model1,intermediate_model2 intermediate
@@ -121,8 +121,8 @@ graph LR;
     input_mdl-->preprocessor
     preprocessor-->intermediate_mdl
 
-    classDef input fill:green
-    classDef intermediate fill:crimson
+    classDef input stroke:none,fill:green,color:white
+    classDef intermediate stroke:none,fill:orangered,color:white
 
     class input_mdl input
     class intermediate_mdl intermediate
@@ -147,8 +147,8 @@ graph LR;
     intermediate_mdl-->parser
     parser-->intermediate_ast
 
-    classDef intermediate fill:crimson
-
+    classDef intermediate stroke:none,fill:orangered,color:white
+ 
     class intermediate_mdl,intermediate_ast intermediate
 ```
 
@@ -171,7 +171,7 @@ graph LR;
     intermediate_ast-->reader
     reader-->intermediate_model1
 
-    classDef intermediate fill:crimson
+    classDef intermediate stroke:none,fill:orangered,color:white
 
     class intermediate_ast,intermediate_model1 intermediate
 ```
@@ -215,7 +215,7 @@ graph LR;
     intermediate_model1-->analyzer
     analyzer-->intermediate_model2
 
-    classDef intermediate fill:crimson
+    classDef intermediate stroke:none,fill:orangered,color:white
 
     class intermediate_model1,intermediate_model2 intermediate
 ```
@@ -286,8 +286,8 @@ graph LR;
     intermediate_model2-->generator
     generator-->output_c
 
-    classDef intermediate fill:crimson
-    classDef output fill:blue
+    classDef intermediate stroke:none,fill:orangered,color:white
+    classDef output stroke:none,fill:royalblue,color:white
 
     class intermediate_model2 intermediate
     class output_c output
