@@ -112,6 +112,22 @@ graph TB;
 
 ## Phase 1: Preprocess and Flatten
 
+```mermaid
+graph LR;
+    input_mdl["{model}.mdl"]
+    preprocessor("preprocessVensimModel<br/><div style='font-size:0.8em'>(@sdeverywhere/parse)</div>")
+    intermediate_mdl["processed.mdl"]
+
+    input_mdl-->preprocessor
+    preprocessor-->intermediate_mdl
+
+    classDef input fill:green
+    classDef intermediate fill:crimson
+
+    class input_mdl input
+    class intermediate_mdl intermediate
+```
+
 In the first phase, the Vensim model file(s) are preprocessed to make the definitions easier for the parsing phase to digest.
 
 In the common case where there is a single `.mdl` file, that file is passed through a preprocessor.
@@ -122,6 +138,20 @@ In the case of a complex model that consists of multiple "submodels" (i.e., mult
 
 ## Phase 2: Parse
 
+```mermaid
+graph LR;
+    intermediate_mdl["processed.mdl"]
+    parser("parseVensimModel<br/><div style='font-size:0.8em'>(@sdeverywhere/parse)</div>")
+    intermediate_ast["AST"]
+
+    intermediate_mdl-->parser
+    parser-->intermediate_ast
+
+    classDef intermediate fill:crimson
+
+    class intermediate_mdl,intermediate_ast intermediate
+```
+
 In the second phase, a single preprocessed `.mdl` file is passed to the `parseVensimModel` function (part of the [@sdeverywhere/parse](https://github.com/climateinteractive/SDEverywhere/tree/main/packages/parse) package), which parses the model definitions and produces an abstract syntax tree (AST).
 
 The AST is an in-memory representation of the model that allows later phases to work with the model definitions in a way that is not strongly tied to the source file format.
@@ -131,6 +161,20 @@ The AST is designed to be file format agnostic, meaning that once a model file i
 Internally, the `parseVensimModel` function uses the [antlr4-vensim](https://github.com/climateinteractive/antlr4-vensim) package to parse the dimension definitions and equations from the `.mdl` file and produce the AST.
 
 ## Phase 3: Read Dimensions and Variables
+
+```mermaid
+graph LR;
+    intermediate_ast["AST"]
+    reader("readDimensionDefs + readVariables<br/><div style='font-size:0.8em'>(@sdeverywhere/compile)</div>")
+    intermediate_model1["Unresolved Model<br/><div style='font-size:0.8em'>(DimensionDefs + Variables)</div>"]
+
+    intermediate_ast-->reader
+    reader-->intermediate_model1
+
+    classDef intermediate fill:crimson
+
+    class intermediate_ast,intermediate_model1 intermediate
+```
 
 The AST from the second phase is the input to the third phase.
 This phase has two parts.
@@ -161,6 +205,20 @@ This notation is handled as a top-level alternative for the RHS in the grammar.
 When `readVariables` finds a constant list, it creates new `Variable` instances, one for each index in the constant list.
 
 ## Phase 4: Analyze Equations
+
+```mermaid
+graph LR;
+    intermediate_model1["Unresolved Model<br/><div style='font-size:0.8em'>(DimensionDefs + Variables)</div>"]
+    analyzer("analyze<br/><div style='font-size:0.8em'>(@sdeverywhere/compile)</div>")
+    intermediate_model2["Resolved Model<br/><div style='font-size:0.8em'>(DimensionDefs + Variables)</div>"]
+
+    intermediate_model1-->analyzer
+    analyzer-->intermediate_model2
+
+    classDef intermediate fill:crimson
+
+    class intermediate_model1,intermediate_model2 intermediate
+```
 
 In the fourth phase, the `Variable` objects created during the third phase are analyzed, and the right-hand side of each equation is examined to determine which variables and functions it references.
 
@@ -218,6 +276,22 @@ This phase will throw an error if it encounters inconsistencies, such as variabl
 At the completion of this phase, if everything is valid, the `Variable` objects are considered fully resolved and ready to be passed to the code generation phase.
 
 ## Phase 5: Generate Code
+
+```mermaid
+graph LR;
+    intermediate_model2["Resolved Model<br/><div style='font-size:0.8em'>(DimensionDefs + Variables)</div>"]
+    generator("generateCode<br/><div style='font-size:0.8em'>(@sdeverywhere/compile)</div>")
+    output_c["processed.c"]
+
+    intermediate_model2-->generator
+    generator-->output_c
+
+    classDef intermediate fill:crimson
+    classDef output fill:blue
+
+    class intermediate_model2 intermediate
+    class output_c output
+```
 
 In the last phase, the analyzed equations are used to generate C or JavaScript code that can be used to run the model.
 
