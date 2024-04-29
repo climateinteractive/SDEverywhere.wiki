@@ -513,7 +513,7 @@ The input/output section has the code that sends output variable values to the o
 graph TB;
     A["Declare variables"]
     B["Initialize constants"]
-    C["Set input varible values"]
+    C["Set input variable values"]
     D["Initialize levels"]
     E["Evaluate aux variables<br/><div style='color:red;font-size:0.8em'>time = <em>t</em>"]
     F["Capture output variable values"]
