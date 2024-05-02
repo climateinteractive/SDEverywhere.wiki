@@ -1,65 +1,68 @@
-The following table lists the Vensim functions that are currently supported by SDEverywhere.  This is a subset of the full [list of Vensim functions](https://www.vensim.com/documentation/22300.html) that can be found in the Vensim help documentation.
+The following table lists the Vensim functions that are currently supported by SDEverywhere.
 
-If you have a model that uses a function that is not currently supported, contributions are welcome!  Consult with the maintainers on the SDEverywhere [discussion board](https://github.com/climateinteractive/SDEverywhere/discussions) for assistance.
+Notes:
+* This is a subset of the full [list of Vensim functions](https://www.vensim.com/documentation/22300.html) that can be found in the Vensim help documentation.
+* The "C" column shows which functions are supported when C is the code generation target.
+* The "JS" column shows which functions are supported when JavaScript is the code generation target. _NOTE: As of May 2024, the JavaScript target is still under development on a branch; see [#437](https://github.com/climateinteractive/SDEverywhere/issues/437) for more details._
+* If you have a model that uses a function that is not currently supported, contributions are welcome!  Consult with the maintainers on the SDEverywhere [discussion board](https://github.com/climateinteractive/SDEverywhere/discussions) for assistance.
+* Refer to the [[Sample Models]] page for more details on sample models included in this repository that are used to validate SDEverywhere's handling of these functions.
 
-Refer to the [[Sample Models]] page for more details on sample models included in this repository that are used to validate SDEverywhere's handling of these functions.
-
-| Function | Notes |
-| -------- | ----- |
-| [ABS](https://www.vensim.com/documentation/fn_abs.html)
-| [ACTIVE INITIAL](https://www.vensim.com/documentation/fn_active_initial.html)
-| [ALLOCATE AVAILABLE](https://www.vensim.com/documentation/fn_allocate_available.html)
-| [ARCCOS](https://www.vensim.com/documentation/fn_arccos.html)
-| [ARCSIN](https://www.vensim.com/documentation/fn_arcsin.html)
-| [ARCTAN](https://www.vensim.com/documentation/fn_arctan.html)
-| [COS](https://www.vensim.com/documentation/fn_cos.html)
-| [DELAY1](https://www.vensim.com/documentation/fn_delay1.html)
-| [DELAY1I](https://www.vensim.com/documentation/fn_delay1.html)
-| [DELAY3](https://www.vensim.com/documentation/fn_delay3.html)
-| [DELAY3I](https://www.vensim.com/documentation/fn_delay3.html)
-| [DELAY FIXED](https://www.vensim.com/documentation/fn_delay_fixed.html)
-| [DEPRECIATE STRAIGHTLINE](https://www.vensim.com/documentation/fn_depreciate_straightline.html) | The `fisc` (fiscal period) argument is [not currently supported](https://github.com/climateinteractive/SDEverywhere/pull/264).
-| [ELMCOUNT](https://www.vensim.com/documentation/fn_elmcount.html)
-| [EXP](https://www.vensim.com/documentation/fn_exp.html)
-| [GAME](https://www.vensim.com/documentation/fn_game.html) | This is currently implemented as a no-op (it returns the input value).<br/>If you would like to help add support for a "game mode" in SDEverywhere, please get in touch.
-| [GAMMA LN](https://www.vensim.com/documentation/fn_gamma_ln.html)
-| [GET DATA BETWEEN TIMES](https://www.vensim.com/documentation/fn_get_data_between_times.html)
-| [GET DIRECT CONSTANTS](https://www.vensim.com/documentation/fn_get_direct_constants.html)
-| [GET DIRECT DATA](https://www.vensim.com/documentation/fn_get_direct_data.html)
-| [GET DIRECT LOOKUPS](https://www.vensim.com/documentation/fn_get_direct_lookups.html)
-| [GET DIRECT SUBSCRIPT](https://www.vensim.com/documentation/fn_get_direct_subscript.html) | Currently only `csv` files are supported for this function (no `xls[x]` support yet).
-| [IF THEN ELSE](https://www.vensim.com/documentation/fn_if_then_else.html)
-| [INITIAL](https://www.vensim.com/documentation/fn_initial.html)
-| [INTEG](https://www.vensim.com/documentation/fn_integ.html)
-| [INTEGER](https://www.vensim.com/documentation/fn_integer.html)
-| [LN](https://www.vensim.com/documentation/fn_ln.html)
-| [LOOKUP BACKWARD](https://www.vensim.com/documentation/fn_lookup_backward.html)
-| [LOOKUP FORWARD](https://www.vensim.com/documentation/fn_lookup_forward.html)
-| [LOOKUP INVERT](https://www.vensim.com/documentation/fn_lookup_invert.html)
-| [MAX](https://www.vensim.com/documentation/fn_max.html)
-| [MIN](https://www.vensim.com/documentation/fn_min.html)
-| [MODULO](https://www.vensim.com/documentation/fn_modulo.html)
-| [NPV](https://www.vensim.com/documentation/fn_npv.html)
-| [POWER](https://www.vensim.com/documentation/fn_power.html)
-| [PULSE](https://www.vensim.com/documentation/fn_pulse.html)
-| [PULSE TRAIN](https://www.vensim.com/documentation/fn_pulse_train.html)
-| [QUANTUM](https://www.vensim.com/documentation/fn_quantum.html)
-| [RAMP](https://www.vensim.com/documentation/fn_ramp.html)
-| [SAMPLE IF TRUE](https://www.vensim.com/documentation/fn_sample_if_true.html)
-| [SIN](https://www.vensim.com/documentation/fn_sin.html)
-| [SMOOTH](https://www.vensim.com/documentation/fn_smooth.html)
-| [SMOOTHI](https://www.vensim.com/documentation/fn_smooth.html)
-| [SMOOTH3](https://www.vensim.com/documentation/fn_smooth3.html)
-| [SMOOTH3I](https://www.vensim.com/documentation/fn_smooth3.html)
-| [SQRT](https://www.vensim.com/documentation/fn_sqrt.html)
-| [STEP](https://www.vensim.com/documentation/fn_step.html)
-| [TAN](https://www.vensim.com/documentation/fn_tan.html)
-| [TREND](https://www.vensim.com/documentation/fn_trend.html)
-| [VECTOR ELM MAP](https://www.vensim.com/documentation/fn_vector_elm_map.html)
-| [VECTOR SELECT](https://www.vensim.com/documentation/fn_vector_select.html) | Currently the only supported `numerical_action` values are 0 (sum) and 3 (max).
-| [VECTOR SORT ORDER](https://www.vensim.com/documentation/fn_vector_sort_order.html)
-| [VMAX](https://www.vensim.com/documentation/fn_vmax.html)
-| [VMIN](https://www.vensim.com/documentation/fn_vmin.html)
-| [WITH LOOKUP](https://www.vensim.com/documentation/fn_with_lookup.html)
-| [XIDZ](https://www.vensim.com/documentation/fn_xidz.html)
-| [ZIDZ](https://www.vensim.com/documentation/fn_zidz.html)
+| Function | C | JS | Notes |
+| -------- | - | -- | ----- |
+| [ABS](https://www.vensim.com/documentation/fn_abs.html) | :white_check_mark: | :white_check_mark:
+| [ACTIVE INITIAL](https://www.vensim.com/documentation/fn_active_initial.html) | :white_check_mark: | :white_check_mark:
+| [ALLOCATE AVAILABLE](https://www.vensim.com/documentation/fn_allocate_available.html) | :white_check_mark: | :x:
+| [ARCCOS](https://www.vensim.com/documentation/fn_arccos.html) | :white_check_mark: | :white_check_mark:
+| [ARCSIN](https://www.vensim.com/documentation/fn_arcsin.html) | :white_check_mark: | :white_check_mark:
+| [ARCTAN](https://www.vensim.com/documentation/fn_arctan.html) | :white_check_mark: | :white_check_mark:
+| [COS](https://www.vensim.com/documentation/fn_cos.html) | :white_check_mark: | :white_check_mark:
+| [DELAY1](https://www.vensim.com/documentation/fn_delay1.html) | :white_check_mark: | :white_check_mark:
+| [DELAY1I](https://www.vensim.com/documentation/fn_delay1.html) | :white_check_mark: | :white_check_mark:
+| [DELAY3](https://www.vensim.com/documentation/fn_delay3.html) | :white_check_mark: | :white_check_mark:
+| [DELAY3I](https://www.vensim.com/documentation/fn_delay3.html) | :white_check_mark: | :white_check_mark:
+| [DELAY FIXED](https://www.vensim.com/documentation/fn_delay_fixed.html) | :white_check_mark: | :x:
+| [DEPRECIATE STRAIGHTLINE](https://www.vensim.com/documentation/fn_depreciate_straightline.html) | :warning: | :x: | The `fisc` (fiscal period) argument is [not currently supported](https://github.com/climateinteractive/SDEverywhere/pull/264).
+| [ELMCOUNT](https://www.vensim.com/documentation/fn_elmcount.html) | :white_check_mark: | :white_check_mark:
+| [EXP](https://www.vensim.com/documentation/fn_exp.html) | :white_check_mark: | :white_check_mark:
+| [GAME](https://www.vensim.com/documentation/fn_game.html) | :warning: | :warning: | This is currently implemented as a no-op (it returns the input value).<br/>Support for "game mode" in SDEverywhere is planned for 2024 Q2.
+| [GAMMA LN](https://www.vensim.com/documentation/fn_gamma_ln.html) | :white_check_mark: | :x:
+| [GET DATA BETWEEN TIMES](https://www.vensim.com/documentation/fn_get_data_between_times.html) | :white_check_mark: | :white_check_mark:
+| [GET DIRECT CONSTANTS](https://www.vensim.com/documentation/fn_get_direct_constants.html) | :white_check_mark: | :white_check_mark:
+| [GET DIRECT DATA](https://www.vensim.com/documentation/fn_get_direct_data.html) | :white_check_mark: | :white_check_mark:
+| [GET DIRECT LOOKUPS](https://www.vensim.com/documentation/fn_get_direct_lookups.html) | :white_check_mark: | :white_check_mark:
+| [GET DIRECT SUBSCRIPT](https://www.vensim.com/documentation/fn_get_direct_subscript.html) | :warning: | :warning: | Currently only `csv` files are supported for this function (no `xlsx` support yet).
+| [IF THEN ELSE](https://www.vensim.com/documentation/fn_if_then_else.html) | :white_check_mark: | :white_check_mark:
+| [INITIAL](https://www.vensim.com/documentation/fn_initial.html) | :white_check_mark: | :white_check_mark:
+| [INTEG](https://www.vensim.com/documentation/fn_integ.html) | :white_check_mark: | :white_check_mark:
+| [INTEGER](https://www.vensim.com/documentation/fn_integer.html) | :white_check_mark: | :white_check_mark:
+| [LN](https://www.vensim.com/documentation/fn_ln.html) | :white_check_mark: | :white_check_mark:
+| [LOOKUP BACKWARD](https://www.vensim.com/documentation/fn_lookup_backward.html) | :white_check_mark: | :white_check_mark:
+| [LOOKUP FORWARD](https://www.vensim.com/documentation/fn_lookup_forward.html) | :white_check_mark: | :white_check_mark:
+| [LOOKUP INVERT](https://www.vensim.com/documentation/fn_lookup_invert.html) | :white_check_mark: | :white_check_mark:
+| [MAX](https://www.vensim.com/documentation/fn_max.html) | :white_check_mark: | :white_check_mark:
+| [MIN](https://www.vensim.com/documentation/fn_min.html) | :white_check_mark: | :white_check_mark:
+| [MODULO](https://www.vensim.com/documentation/fn_modulo.html) | :white_check_mark: | :white_check_mark:
+| [NPV](https://www.vensim.com/documentation/fn_npv.html) | :white_check_mark: | :white_check_mark:
+| [POWER](https://www.vensim.com/documentation/fn_power.html) | :white_check_mark: | :white_check_mark:
+| [PULSE](https://www.vensim.com/documentation/fn_pulse.html) | :white_check_mark: | :white_check_mark:
+| [PULSE TRAIN](https://www.vensim.com/documentation/fn_pulse_train.html) | :white_check_mark: | :white_check_mark:
+| [QUANTUM](https://www.vensim.com/documentation/fn_quantum.html) | :white_check_mark: | :white_check_mark:
+| [RAMP](https://www.vensim.com/documentation/fn_ramp.html) | :white_check_mark: | :white_check_mark:
+| [SAMPLE IF TRUE](https://www.vensim.com/documentation/fn_sample_if_true.html) | :white_check_mark: | :white_check_mark:
+| [SIN](https://www.vensim.com/documentation/fn_sin.html) | :white_check_mark: | :white_check_mark:
+| [SMOOTH](https://www.vensim.com/documentation/fn_smooth.html) | :white_check_mark: | :white_check_mark:
+| [SMOOTHI](https://www.vensim.com/documentation/fn_smooth.html) | :white_check_mark: | :white_check_mark:
+| [SMOOTH3](https://www.vensim.com/documentation/fn_smooth3.html) | :white_check_mark: | :white_check_mark:
+| [SMOOTH3I](https://www.vensim.com/documentation/fn_smooth3.html) | :white_check_mark: | :white_check_mark:
+| [SQRT](https://www.vensim.com/documentation/fn_sqrt.html) | :white_check_mark: | :white_check_mark:
+| [STEP](https://www.vensim.com/documentation/fn_step.html) | :white_check_mark: | :white_check_mark:
+| [TAN](https://www.vensim.com/documentation/fn_tan.html) | :white_check_mark: | :white_check_mark:
+| [TREND](https://www.vensim.com/documentation/fn_trend.html) | :white_check_mark: | :white_check_mark:
+| [VECTOR ELM MAP](https://www.vensim.com/documentation/fn_vector_elm_map.html) | :white_check_mark: | :white_check_mark:
+| [VECTOR SELECT](https://www.vensim.com/documentation/fn_vector_select.html) | :warning: | :warning: | Currently the only supported `numerical_action` values are 0 (sum) and 3 (max).
+| [VECTOR SORT ORDER](https://www.vensim.com/documentation/fn_vector_sort_order.html) | :white_check_mark: | :white_check_mark:
+| [VMAX](https://www.vensim.com/documentation/fn_vmax.html) | :white_check_mark: | :white_check_mark:
+| [VMIN](https://www.vensim.com/documentation/fn_vmin.html) | :white_check_mark: | :white_check_mark:
+| [WITH LOOKUP](https://www.vensim.com/documentation/fn_with_lookup.html) | :white_check_mark: | :white_check_mark:
+| [XIDZ](https://www.vensim.com/documentation/fn_xidz.html) | :white_check_mark: | :white_check_mark:
+| [ZIDZ](https://www.vensim.com/documentation/fn_zidz.html) | :white_check_mark: | :white_check_mark:
