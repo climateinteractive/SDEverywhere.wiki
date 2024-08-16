@@ -3,7 +3,7 @@ The following table lists the Vensim functions that are currently supported by S
 Notes:
 * This is a subset of the full [list of Vensim functions](https://www.vensim.com/documentation/22300.html) that can be found in the Vensim help documentation.
 * The "C" column shows which functions are supported when C is the code generation target.
-* The "JS" column shows which functions are supported when JavaScript is the code generation target. _NOTE: As of May 2024, the JavaScript target is still under development on a branch; see [#437](https://github.com/climateinteractive/SDEverywhere/issues/437) for more details._
+* The "JS" column shows which functions are supported when JavaScript is the code generation target.
 * If you have a model that uses a function that is not currently supported, contributions are welcome!  Consult with the maintainers on the SDEverywhere [discussion board](https://github.com/climateinteractive/SDEverywhere/discussions) for assistance.
 * Refer to the [[Sample Models]] page for more details on sample models included in this repository that are used to validate SDEverywhere's handling of these functions.
 
