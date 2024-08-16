@@ -24,7 +24,7 @@ Notes:
 | [DEPRECIATE STRAIGHTLINE](https://www.vensim.com/documentation/fn_depreciate_straightline.html) | :warning: | :x: | The `fisc` (fiscal period) argument is [not currently supported](https://github.com/climateinteractive/SDEverywhere/pull/264).
 | [ELMCOUNT](https://www.vensim.com/documentation/fn_elmcount.html) | :white_check_mark: | :white_check_mark:
 | [EXP](https://www.vensim.com/documentation/fn_exp.html) | :white_check_mark: | :white_check_mark:
-| [GAME](https://www.vensim.com/documentation/fn_game.html) | :warning: | :warning: | This is currently implemented as a no-op (it returns the input value).<br/>Support for "game mode" in SDEverywhere is planned for 2024 Q2.
+| [GAME](https://www.vensim.com/documentation/fn_game.html) | :white_check_mark: | :white_check_mark: | Full support for the `GAME` function was added in August 2024.<br>See [#483](https://github.com/climateinteractive/SDEverywhere/issues/483) for more details.
 | [GAMMA LN](https://www.vensim.com/documentation/fn_gamma_ln.html) | :white_check_mark: | :x:
 | [GET DATA BETWEEN TIMES](https://www.vensim.com/documentation/fn_get_data_between_times.html) | :white_check_mark: | :white_check_mark:
 | [GET DIRECT CONSTANTS](https://www.vensim.com/documentation/fn_get_direct_constants.html) | :white_check_mark: | :white_check_mark:
