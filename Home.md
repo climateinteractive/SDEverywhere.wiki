@@ -4,7 +4,7 @@
 
 * [[Creating a Web Application]]
 * [[Integrating a Model into a Native Application]]
-* [[Testing Your Model with model-check]]
+* [[Testing and Comparing Your Model]]
 * [[Supported Vensim Functions]]
 
 ## Documentation for contributors
