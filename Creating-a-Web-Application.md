@@ -2,11 +2,18 @@ This page provides the latest guidance on creating a web application using SDEve
 
 On this page:
 
+* [Recommended Tools](#recommended-tools)
 * [Recommended Project Structure](#recommended-project-structure)
 * [Local Development](#local-development)
 * [Building and Deploying](#building-and-deploying)
 * [Testing and Comparing](#testing-and-comparing)
 * [Troubleshooting](#troubleshooting)
+
+## Recommended Tools
+
+If you are new to software development, we highly recommend installing the following (free) tools before developing a project using SDEverywhere:
+* [Visual Studio Code](https://code.visualstudio.com/) is a great tool for editing and exploring source code
+* [GitHub Desktop](https://desktop.github.com/) is a simple (but effective) tool for working with a Git repository
 
 ## Recommended Project Structure
 
@@ -57,6 +64,30 @@ Other projects have successfully built applications that combine SDEverywhere wi
 No matter which framework you choose, you should be able to build on top of the `@sdeverywhere` npm packages, which present TypeScript/JavaScript APIs that can be used to build and run your model.
 
 ## Local Development
+
+When developing a web application, it is important to have a local development environment that allows for rapid iteration.
+
+The default project template created by the "Quick Start" instructions includes a `dev` script.
+When you run `npm run dev`, it uses the `sde dev` command (from the `@sdeverywhere/cli` package) to launch a local development environment on your computer.
+It will start a builder process that rebuilds your app and runs QA checks against your model any time you save changes to your `mdl` file.
+You can leave the builder running while developing your model in Vensim.
+The app and model-check tabs in your browser will refresh automatically whenever you save changes in Vensim or make edits to your application code.
+
+The `sde dev` process watches the file system and automatically refreshes only those parts of the app or model-check report that are affected by your changes:
+* When you change the `mdl` file, the builder will regenerate the JavaScript (or C and WebAssembly) version of your model, and the app will refresh automatically.
+* When you change the `csv` files in the `config` folder, the builder will generate new JavaScript "spec" files into your `packages/core` folder.
+   * If the config changes affect how the model is generated (for example, if you add a graph with a new variable, or expose a new slider), the builder will regenerate the JavaScript (or C and WebAssembly) version of your model, and the app will refresh automatically.
+   * If the config changes only affect how the graphs and sliders appear in your app, the builder will update those "spec" files and the app will refresh automatically.
+* When you change the `checks.yaml` or `comparisons.yaml` files, the live model-check report will re-run the tests and refresh the results automatically.
+* When you change your app source (`js` or `ts`) files (under the `packages/app/src` folder), the app will refresh automatically.
+   * We recommend using [Vite](https://vite.dev/) for both local development and production bundling.
+   * The default project template includes a `vite.config.js` file, and the `sde.config.js` file includes the `@sdeverywhere/plugin-vite` package, which allows for seamless integration of Vite into the SDEverywhere build process.
+* When you change your core package source files (under the `packages/core/src` folder), the app will also refresh automatically.
+
+Note that "refresh automatically" is the key phrase here.
+Once you launch the local development environment, you can (and should) keep it running alongside Vensim and your other development tools (e.g., Visual Studio Code).
+The builder will automatically rebuild and regenerate files as described above, so it is not necessary to stop and restart the `dev` script each time you make a change to your Vensim model or source code.
+The builder will display build status and error messages, both in your "terminal" window and in a panel in the bottom-right corner of the app and model-check report.
 
 ## Building and Deploying
 
