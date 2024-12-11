@@ -58,7 +58,7 @@ The key elements are:
 The default project template created by the "Quick Start" instructions contains the source code for a a very simple web application that uses the jQuery framework.
 We chose jQuery as a sort of "lowest common denominator" framework; the code is easy to read and understand, but there are better, more modern web frameworks that may be suitable for your project.
 
-You are free to choose whatever framework you are most comfortable with, or no framework at all!
+👉 You are free to choose whatever framework you are most comfortable with, or no framework at all!
 At Climate Interactive, we use [Svelte](https://svelte.dev/) to develop our En-ROADS and C-ROADS simulators.
 Other projects have successfully built applications that combine SDEverywhere with other frameworks like React and Vue.
 No matter which framework you choose, you should be able to build on top of the `@sdeverywhere` npm packages, which present TypeScript/JavaScript APIs that can be used to build and run your model.
@@ -84,7 +84,7 @@ The `sde dev` process watches the file system and automatically refreshes only t
    * The default project template includes a `vite.config.js` file, and the `sde.config.js` file includes the `@sdeverywhere/plugin-vite` package, which allows for seamless integration of Vite into the SDEverywhere build process.
 * When you change your core package source files (under the `packages/core/src` folder), the app will also refresh automatically.
 
-Note that "refresh automatically" is the key phrase here.
+👉 Note that "refresh automatically" is the key phrase here.
 Once you launch the local development environment, you can (and should) keep it running alongside Vensim and your other development tools (e.g., Visual Studio Code).
 The builder will automatically rebuild and regenerate files as described above, so it is not necessary to stop and restart the `dev` script each time you make a change to your Vensim model or source code.
 The builder will display build status and error messages, both in your "terminal" window and in a panel in the bottom-right corner of the app and model-check report.
@@ -111,19 +111,19 @@ Running `npm run build` in your project will use [Vite](https://vite.dev/) under
 
 You can deploy your web application (and/or the model-check report) by uploading the three (html, css, and js) files to any web server capable of serving a static website.
 
-We highly recommend setting up a continuous integration (CI) system for your project.
-Using CI, you can have machines automatically build, test, and deploy your project every time you push a change to your Git repository.
-This makes your build and QA process easier, more reliable, and less dependent on error-prone and manual build/deployment steps.
-A good default choice is ([GitHub Actions](https://github.com/features/actions), especially if your project is already hosted on GitHub.
-You can check out the [build.yaml](https://github.com/climateinteractive/SDEverywhere/blob/main/.github/workflows/build.yaml) file that we use to configure GitHub Actions for the SDEverywhere project, which runs every time we push a change to the repository.
-
-There are many different website hosting services, some of which are completely free.
+👉 There are many different website hosting services, some of which are completely free.
 Which one is right for you depends on your project and your goals.
 Here is a non-exhaustive list of hosting options for you to consider:
 * [GitHub Pages](https://pages.github.com/) is free and easy to configure if your project is already hosted on GitHub
 * [Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html) offers a generous free tier
 * [Vercel](https://vercel.com/), [Netlify](https://www.netlify.com/), and other similar services offer free and paid options
 * [Nginx](https://nginx.org/) running on your own server or in the cloud (using [Amazon EC2](https://aws.amazon.com/ec2/) for example)
+
+👉 We highly recommend setting up a continuous integration (CI) system for your project.
+Using CI, you can have machines automatically build, test, and deploy your project every time you push a change to your Git repository.
+This makes your build and QA process easier, more reliable, and less dependent on error-prone and manual build/deployment steps.
+A good default choice is ([GitHub Actions](https://github.com/features/actions), especially if your project is already hosted on GitHub.
+You can check out the [build.yaml](https://github.com/climateinteractive/SDEverywhere/blob/main/.github/workflows/build.yaml) file that we use to configure GitHub Actions for the SDEverywhere project, which runs every time we push a change to the repository.
 
 ## Testing and Comparing
 
