@@ -91,6 +91,34 @@ The builder will display build status and error messages, both in your "terminal
 
 ## Building and Deploying
 
+When you are ready to share your project with others, SDEverywhere makes it easy to bundle your application so that it can be deployed to any web server.
+
+Similar to what is described in the [Local Development](#local-development) section above, the default project template created by the "Quick Start" instructions includes a `build` script.
+When you run `npm run build`, it uses the `sde bundle` command (from the `@sdeverywhere/cli` package) to bundle your web application source code and the generated model together into a small set of files that can be deployed to a web server.
+
+The `sde bundle` process follows a similar set of steps as described above for the `sde dev` command (the `sde.config.js` file is used to configure both the `sde dev` and `sde bundle` commands).
+Running `npm run build` in your project will use [Vite](https://vite.dev/) under the hood to produce the following:
+* The generated web application (under `packages/app/public`)
+   * `index.html`
+   * `index-XXXXXX.css`
+   * `index-YYYYYY.js`
+* The generated model-check report (under `sde-prep/check-report`)
+   * `index.html`
+   * `index-XXXXXX.css`
+   * `index-YYYYYY.js`
+* The generated model-check bundle (under `sde-prep`)
+   * `check-bundle.js` (see [Testing and Comparing](#testing-and-comparing) below for more details)
+
+You can deploy your web application (and/or the model-check report) by uploading the three (html, css, and js) files to any web server capable of serving a static website.
+
+There are many different website hosting services, some of which are completely free.
+Which one is right for you depends on your project and your goals.
+Here is a non-exhaustive list of hosting options for you to consider:
+* [GitHub Pages](https://pages.github.com/) is free and easy to configure if your project is already hosted on GitHub
+* [Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html) offers a generous free tier
+* [Vercel](https://vercel.com/), [Netlify](https://www.netlify.com/), and other similar services offer free and paid options
+* [Nginx](https://nginx.org/) running on your own server or in the cloud (using [Amazon EC2](https://aws.amazon.com/ec2/) for example)
+
 ## Testing and Comparing
 
 When developing a model and web application in tandem, it is very helpful to see how model changes affect the behavior of the model as compared to a previous version.
@@ -98,6 +126,9 @@ The previous version could be the latest version from your primary (e.g., `main`
 
 For any of these cases, you can use the `@sdeverywhere/plugin-check` package to run checks and comparisons and generate a report that allows you to see at a glance how the model behavior has changed.
 You can run this "model-check" tool locally in parallel with your app, and you can also run it as part of your continuous integration setup (e.g., on GitHub Actions) so that the reports can be shared with others.
+
+The `sde bundle` command (described in [Building and Deploying](#building-and-deploying) above) will generate a `check-bundle.js` file.
+Your generated model and all the related configuration (for displaying graphs, etc) is rolled up into this single file, which can be used as the reference/baseline model for a model-check run.
 
 For more details, consult the [[Testing and Comparing Your Model]] page.
 
