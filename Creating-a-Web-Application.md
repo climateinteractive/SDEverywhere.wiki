@@ -77,7 +77,7 @@ The `sde dev` process watches the file system and automatically refreshes only t
 * When you change the `mdl` file, the builder will regenerate the JavaScript (or C and WebAssembly) version of your model, and the app will refresh automatically.
 * When you change the `csv` files in the `config` folder, the builder will generate new JavaScript "spec" files into your `packages/core` folder.
    * If the config changes affect how the model is generated (for example, if you add a graph with a new variable, or expose a new slider), the builder will regenerate the JavaScript (or C and WebAssembly) version of your model, and the app will refresh automatically.
-   * If the config changes only affect how the graphs and sliders appear in your app, the builder will update those "spec" files and the app will refresh automatically.
+   * If the config changes only affect how the graphs and sliders appear in your app (for example, if you change a graph title or the units label for a slider), the builder will update those "spec" files and the app will refresh automatically.
 * When you change the `checks.yaml` or `comparisons.yaml` files, the live model-check report will re-run the tests and refresh the results automatically.
 * When you change your app source (`js` or `ts`) files (under the `packages/app/src` folder), the app will refresh automatically.
    * We recommend using [Vite](https://vite.dev/) for both local development and production bundling.
