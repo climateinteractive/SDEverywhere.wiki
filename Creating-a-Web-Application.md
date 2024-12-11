@@ -111,6 +111,12 @@ Running `npm run build` in your project will use [Vite](https://vite.dev/) under
 
 You can deploy your web application (and/or the model-check report) by uploading the three (html, css, and js) files to any web server capable of serving a static website.
 
+We highly recommend setting up a continuous integration (CI) system for your project.
+Using CI, you can have machines automatically build, test, and deploy your project every time you push a change to your Git repository.
+This makes your build and QA process easier, more reliable, and less dependent on error-prone and manual build/deployment steps.
+A good default choice is ([GitHub Actions](https://github.com/features/actions), especially if your project is already hosted on GitHub.
+You can check out the [build.yaml](https://github.com/climateinteractive/SDEverywhere/blob/main/.github/workflows/build.yaml) file that we use to configure GitHub Actions for the SDEverywhere project, which runs every time we push a change to the repository.
+
 There are many different website hosting services, some of which are completely free.
 Which one is right for you depends on your project and your goals.
 Here is a non-exhaustive list of hosting options for you to consider:
