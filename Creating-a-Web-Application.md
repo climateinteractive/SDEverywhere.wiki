@@ -1,5 +1,13 @@
 This page provides the latest guidance on creating a web application using SDEverywhere.
 
+On this page:
+
+* [Recommended Project Structure](#recommended-project-structure)
+* [Local Development](#local-development)
+* [Building and Deploying](#building-and-deploying)
+* [Testing and Comparing](#testing-and-comparing)
+* [Troubleshooting](#troubleshooting)
+
 ## Recommended project structure
 
 It is recommended that you develop your Vensim model and web application code together in the same Git repository.
@@ -47,6 +55,20 @@ You are free to choose whatever framework you are most comfortable with, or no f
 At Climate Interactive, we use [Svelte](https://svelte.dev/) to develop our En-ROADS and C-ROADS simulators.
 Other projects have successfully built applications that combine SDEverywhere with other frameworks like React and Vue.
 No matter which framework you choose, you should be able to build on top of the `@sdeverywhere` npm packages, which present TypeScript/JavaScript APIs that can be used to build and run your model.
+
+## Local Development
+
+## Building and Deploying
+
+## Testing and Comparing
+
+When developing a model and web application in tandem, it is very helpful to see how model changes affect the behavior of the model as compared to a previous version.
+The previous version could be the latest version from your primary (e.g., `main`) branch, or it could be the previous commit on your feature branch, or it could be some known stable/release version.
+
+For any of these cases, you can use the `@sdeverywhere/plugin-check` package to run checks and comparisons and generate a report that allows you to see at a glance how the model behavior has changed.
+You can run this "model-check" tool locally in parallel with your app, and you can also run it as part of your continuous integration setup (e.g., on GitHub Actions) so that the reports can be shared with others.
+
+For more details, consult the [[Testing and Comparing Your Model]] page.
 
 ## Troubleshooting
 
