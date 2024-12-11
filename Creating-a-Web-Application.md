@@ -8,7 +8,7 @@ On this page:
 * [Testing and Comparing](#testing-and-comparing)
 * [Troubleshooting](#troubleshooting)
 
-## Recommended project structure
+## Recommended Project Structure
 
 It is recommended that you develop your Vensim model and web application code together in the same Git repository.
 This makes it easy to track history and ensure that changes to your model will work with your application, and vice versa.
