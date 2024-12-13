@@ -115,6 +115,7 @@ You can deploy your web application (and/or the model-check report) by uploading
 Which one is right for you depends on your project and your goals.
 Here is a non-exhaustive list of hosting options for you to consider:
 * [GitHub Pages](https://pages.github.com/) is free and easy to configure if your project is already hosted on GitHub
+* [GitLab Pages](https://docs.gitlab.com/ee/user/project/pages/) is similarly free and easy to configure if your project is already hosted on GitLab (see this [complete example](https://gricad-gitlab.univ-grenoble-alpes.fr/sarribol/sdeverywhere-sir-gitlab-page) that uses GitLab's CI and Pages features to host an SDEverywhere-generated web app)
 * [Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html) offers a generous free tier
 * [Vercel](https://vercel.com/), [Netlify](https://www.netlify.com/), and other similar services offer free and paid options
 * [Nginx](https://nginx.org/) running on your own server or in the cloud (using [Amazon EC2](https://aws.amazon.com/ec2/) for example)
@@ -122,7 +123,7 @@ Here is a non-exhaustive list of hosting options for you to consider:
 👉 We highly recommend setting up a continuous integration (CI) system for your project.
 Using CI, you can have machines automatically build, test, and deploy your project every time you push a change to your Git repository.
 This makes your build and QA process easier, more reliable, and less dependent on error-prone and manual build/deployment steps.
-A good default choice is ([GitHub Actions](https://github.com/features/actions), especially if your project is already hosted on GitHub.
+A good default choice is [GitHub Actions](https://github.com/features/actions), especially if your project is already hosted on GitHub (or [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) if your project is hosted on GitLab).
 You can check out the [build.yaml](https://github.com/climateinteractive/SDEverywhere/blob/main/.github/workflows/build.yaml) file that we use to configure GitHub Actions for the SDEverywhere project, which runs every time we push a change to the repository.
 
 ## Testing and Comparing
@@ -131,7 +132,7 @@ When developing a model and web application in tandem, it is very helpful to see
 The previous version could be the latest version from your primary (e.g., `main`) branch, or it could be the previous commit on your feature branch, or it could be some known stable/release version.
 
 For any of these cases, you can use the `@sdeverywhere/plugin-check` package to run checks and comparisons and generate a report that allows you to see at a glance how the model behavior has changed.
-You can run this "model-check" tool locally in parallel with your app, and you can also run it as part of your continuous integration setup (e.g., on GitHub Actions) so that the reports can be shared with others.
+You can run this "model-check" tool locally in parallel with your app, and you can also run it as part of your continuous integration setup (e.g., on GitHub Actions or GitLab CI/CD) so that the reports can be shared with others.
 
 The `sde bundle` command (described in [Building and Deploying](#building-and-deploying) above) will generate a `check-bundle.js` file.
 Your generated model and all the related configuration (for displaying graphs, etc) is rolled up into this single file, which can be used as the reference/baseline model for a model-check run.
