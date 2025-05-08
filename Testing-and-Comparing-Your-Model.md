@@ -219,6 +219,12 @@ The `predicates` field should contain one or more predicates, i.e., the behavior
 
 For more examples of different kinds of check tests (including various predicates, combinations of inputs, time ranges, etc), refer to the [checks.yaml](https://github.com/climateinteractive/SDEverywhere/blob/main/examples/sample-check-tests/src/checks/checks.yaml) file in the `sample-check-tests` example.
 
+#### Screenshots
+
+The following is a screenshot of the "Checks" tab in a sample model-check report, which shows two expanded test results, one that is failing (note the red X's) and one that is passing (note the green checkmarks).
+
+<img width="500" alt="Image" src="https://github.com/user-attachments/assets/1cd0dfb8-a139-48e5-b423-f92da10f1585" />
+
 ---
 
 ### Defining Comparisons
@@ -311,6 +317,22 @@ TODO: This section is under construction.  See "More Examples" below for a link 
 #### More Examples
 
 For more examples of different kinds of comparison definitions (including different ways to define scenarios, scenario groups, views, etc), refer to the [comparisons.yaml](https://github.com/climateinteractive/SDEverywhere/blob/main/examples/sample-check-tests/src/comparisons/comparisons.yaml) file in the `sample-check-tests` example.
+
+#### Screenshots
+
+The model-check report includes two separate tabs for viewing comparisons.
+
+The "Comparisons by scenario" tab summary view lists all the input scenarios that were compared:
+<img width="500" alt="Image" src="https://github.com/user-attachments/assets/666b5109-7bcc-4307-b5aa-3e15505535e3" />
+
+Clicking on a scenario will take you to a detail view that shows graphs of all output variables under that input scenario:
+<img width="500" alt="Image" src="https://github.com/user-attachments/assets/08e0e59d-b21b-46be-a501-6963ce96010d" />
+
+The "Comparisons by dataset" tab summary view lists all the datasets (output variables and external datasets) that were compared:
+<img width="500" alt="Image" src="https://github.com/user-attachments/assets/f1dfd9cf-7073-43e5-b9aa-aaf577ae5582" />
+
+Clicking on a dataset will take you to a detail view that shows graphs of that dataset for each tested input scenario:
+<img width="500" alt="Image" src="https://github.com/user-attachments/assets/aa7bad95-f8ca-4459-888d-1d88ef2bad5a" />
 
 ---
 
