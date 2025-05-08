@@ -1,8 +1,7 @@
 On this page:
 
 * [Overview](#overview)
-* [Defining Checks](#defining-checks)
-* [Defining Comparisons](#defining-comparisons)
+* [Defining Checks and Comparisons](#defining-checks-and-comparisons)
 * [Measuring Performance](#measuring-performance)
 
 ## Overview
@@ -35,13 +34,149 @@ With model-check, there are two kinds of tests:
     * Low, medium, and high carbon price (for testing values between "min" and "max")
     * Fossil fuel phase out (multiple "reduce new infrastructure sliders" set together)
 
-## Defining Checks
+## Defining Checks and Comparisons
 
-Coming soon...
+Both checks and comparisons are typically defined in text files in [YAML](https://en.wikipedia.org/wiki/YAML) format, though it is possible to define them in JSON format or in TypeScript/JavaScript code if needed.
 
-## Defining Comparisons
+YAML files are designed to be read and edited by a human, but note that indentation is significant, so you need to be careful.
+We recommend using [VS Code](https://code.visualstudio.com/) to edit these files and installing the [YAML extension](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml).
+The YAML files that are provided in the Quick Start [templates](https://github.com/climateinteractive/SDEverywhere/tree/main/examples/template-default/model) are set up with a reference to the schema at the top (which the YAML extension uses) so that you will get some syntax highlighting (and red squiggles to indicate when the syntax is incorrect).
 
-Coming soon...
+If you follow the [Quick Start](https://github.com/climateinteractive/SDEverywhere?tab=readme-ov-file#quick-start) instructions, the generated template will include sample [checks.yaml](https://github.com/climateinteractive/SDEverywhere/blob/main/examples/template-default/model/checks/checks.yaml) and [comparisons.yaml](https://github.com/climateinteractive/SDEverywhere/blob/main/examples/template-default/model/comparisons/comparisons.yaml) files to get you started.
+Refer to the [Creating a Web Application](https://github.com/climateinteractive/SDEverywhere/wiki/Creating-a-Web-Application#recommended-project-structure) page for an overview of where these files reside in the recommended project structure.
+
+Read the following two subsections for more details on how to define checks and comparisons.
+
+### Defining Checks
+
+The following is an example of a group of check tests, based on the [SIR](https://github.com/climateinteractive/SDEverywhere/tree/main/examples/sir) example project.
+
+```yaml
+- describe: Population Variables
+  tests:
+    - it: should be between 0 and 10000 for all input scenarios
+      scenarios:
+        - preset: matrix
+      datasets:
+        - name: Infectious Population I
+        - name: Recovered Population R
+        - name: Susceptible Population S
+      predicates:
+        - gte: 0
+          lte: 10000
+```
+
+Notes:
+* The "describe" and "it" naming convention comes from unit testing frameworks in the software development world.  This convention encourages naming tests in natural language that describes how the model should behave.  For example, the test above is basically saying "population variables should be within a certain range across all input scenarios".
+* A group of tests starts with a `describe` field.  This is used to group related tests together.
+* A `describe` group should contain one or more items in the `tests` field.
+* Each test starts with an `it` field that describes the expected behavior in plain language.  The text usually begins with "should" (for example, this variable "should always be positive" or "should be close to historical values").
+* Each test includes 3 essential parts -- `scenarios`, `datasets`, and `predicates`:
+  * The `scenarios` field should contain one or more scenarios for which the expectations hold true.  Examples:
+    * A single scenario that includes a single input at a specific value:
+      ```yaml
+      scenarios:
+        - with: Input A
+          at: 50
+      ```
+    * A single scenario that includes a single input at its defined extreme (minimum or maximum) value:
+      ```yaml
+      scenarios:
+        - with: Input A
+          at: max
+      ```
+    * A single scenario that includes multiple input values set at the same time:
+      ```yaml
+      scenarios:
+        - with:
+            - input: Input A
+              at: 50
+            - input: Input B
+              at: 20
+      ```
+    * A single scenario that includes a single input at a specific value:
+      ```yaml
+      scenarios:
+        - with: Input A
+          at: 50
+      ```
+    * Multiple (distinct) scenarios that have the same expected behavior:
+      ```yaml
+      scenarios:
+        - with: Input A
+          at: max
+        - with: Input B
+          at: max
+      ```
+    * A special "matrix" preset that will execute the test once for each input variable at its minimum, and again at its maximum:
+      ```yaml
+      scenarios:
+        - preset: matrix
+      ```
+  * The `datasets` field should contain one or more datasets (output variables or external datasets) for which the expectations hold true.  Examples:
+    * A single dataset referenced by name:
+      ```yaml
+      datasets:
+        - name: Output X
+      ```
+    * Multiple datasets referenced by name (one model output and one external dataset):
+      ```yaml
+      datasets:
+        - name: Output X
+        - name: Historical Y
+          source: HistoricalData
+      ```
+    * Multiple datasets in a predefined group:
+      ```yaml
+      datasets:
+        - group: Key Outputs
+      ```
+  * The `predicates` field should contain one or more predicates, i.e., the behavior you expect to be true for the given scenario/dataset combinations.  Examples:
+    * A predicate that says "greater than 0":
+      ```yaml
+      predicates:
+        - gt: 0
+      ```
+    * A predicate that says "greater than 10 and less than 20 in the year 1900":
+      ```yaml
+      predicates:
+        - gt: 10
+          lt: 20
+          time: 1900
+      ```
+    * A predicate that says "approximately 5 in the years between 1900 and 2000":
+      ```yaml
+      predicates:
+        - approx: 5
+          tolerance: .01
+          time: [1900, 2000]
+      ```
+    * A predicate that says "approximately 5 for the year 2000 and beyond":
+      ```yaml
+      predicates:
+        - approx: 5
+          tolerance: .01
+          time:
+            after_incl: 2000
+      ```
+    * A predicate that says "within the historical data bounds for all years up to and including the year 2000":
+      ```yaml
+      predicates:
+        - gte:
+            dataset:
+              name: Historical X confidence lower bound
+          lte:
+            dataset:
+              name: Historical X confidence upper bound
+          time:
+            before_incl: 2000
+      ```
+
+For more examples of different kinds of check tests (including various predicates, combinations of inputs, time ranges, etc), refer to the [checks.yaml](https://github.com/climateinteractive/SDEverywhere/blob/main/examples/sample-check-tests/src/checks/checks.yaml) file in the `sample-check-tests` example.
+
+### Defining Comparisons
+
+For more examples of different kinds of comparison definitions (including different ways to define scenarios, scenario groups, views, etc), refer to the [comparisons.yaml](https://github.com/climateinteractive/SDEverywhere/blob/main/examples/sample-check-tests/src/comparisons/comparisons.yaml) file in the `sample-check-tests` example.
 
 ## Measuring Performance
 
