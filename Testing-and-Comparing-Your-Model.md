@@ -322,16 +322,16 @@ For more examples of different kinds of comparison definitions (including differ
 
 The model-check report includes two separate tabs for viewing comparisons.
 
-The "Comparisons by scenario" tab summary view lists all the input scenarios that were compared:
+The "Comparisons by scenario" tab summary view lists all the input scenarios that were compared:<br>
 <img width="500" alt="Image" src="https://github.com/user-attachments/assets/666b5109-7bcc-4307-b5aa-3e15505535e3" />
 
-Clicking on a scenario will take you to a detail view that shows graphs of all output variables under that input scenario:
+Clicking on a scenario will take you to a detail view that shows graphs of all output variables under that input scenario:<br>
 <img width="500" alt="Image" src="https://github.com/user-attachments/assets/08e0e59d-b21b-46be-a501-6963ce96010d" />
 
-The "Comparisons by dataset" tab summary view lists all the datasets (output variables and external datasets) that were compared:
+The "Comparisons by dataset" tab summary view lists all the datasets (output variables and external datasets) that were compared:<br>
 <img width="500" alt="Image" src="https://github.com/user-attachments/assets/f1dfd9cf-7073-43e5-b9aa-aaf577ae5582" />
 
-Clicking on a dataset will take you to a detail view that shows graphs of that dataset for each tested input scenario:
+Clicking on a dataset will take you to a detail view that shows graphs of that dataset for each tested input scenario:<br>
 <img width="500" alt="Image" src="https://github.com/user-attachments/assets/aa7bad95-f8ca-4459-888d-1d88ef2bad5a" />
 
 ---
