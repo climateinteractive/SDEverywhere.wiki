@@ -53,7 +53,7 @@ Read the following two subsections for more details on how to define checks and 
 
 ### Defining Checks
 
-The following is an example of a group of check tests, based on the [SIR](https://github.com/climateinteractive/SDEverywhere/tree/main/examples/sir) example project.
+The following is an example of a group of check tests, taken from the [SIR](https://github.com/climateinteractive/SDEverywhere/tree/main/examples/sir) example project.
 
 ```yaml
 - describe: Population Variables
@@ -77,6 +77,7 @@ The following is an example of a group of check tests, based on the [SIR](https:
 * A `describe` group should contain one or more items in the `tests` field.
 * Each test starts with an `it` field that describes the expected behavior in plain language.  The text usually begins with "should" (for example, this variable "should always be positive" or "should be close to historical values").
 * Each test includes 3 essential parts -- `scenarios`, `datasets`, and `predicates`.
+* You are not limited to a single `describe` group or a single `yaml` file.  You can put multiple `describe` groups in a single file, or you can spread out and define many `yaml` files under your `checks` folder (for example, you can have `population.yaml` and `temperature.yaml` and more).
 
 #### Scenarios
 
@@ -109,13 +110,6 @@ The `scenarios` field should contain one or more input scenarios for which the e
           at: 50
         - input: Input B
           at: 20
-  ```
-
-* A single scenario that includes a single input at a specific value:
-  ```yaml
-  scenarios:
-    - with: Input A
-      at: 50
   ```
 
 * Multiple (distinct) scenarios that have the same expected behavior:
@@ -228,6 +222,91 @@ For more examples of different kinds of check tests (including various predicate
 ---
 
 ### Defining Comparisons
+
+The following is an example of a comparison scenario definition, taken from the [SIR](https://github.com/climateinteractive/SDEverywhere/tree/main/examples/sir) example project.
+
+```yaml
+- scenario:
+    title: Custom scenario
+    subtitle: with avg duration=4 and contact rate=2
+    with:
+      - input: Average Duration of Illness d
+        at: 4
+      - input: Initial contact rate
+        at: 2
+```
+
+#### Notes
+
+* A `comparisons.yaml` file will typically have at minimum one or more `scenario` definitions, but you can also have `scenario_group`, `graph_group`, and `view_group` definitions in the same file.
+* You are not limited to a single `yaml` file to hold your comparisons.  You can put multiple definitions in a single file, and you can spread out and define many `yaml` files under your `comparisons` folder (for example, you can have `renewables.yaml` and `economy.yaml` and more).
+
+#### Scenarios
+
+A `scenario` definition represents an input scenario for which each output variable for the two models will be compared.
+The format of a `scenario` is similar to that of a check test (see above), except that it can contain:
+* a `title` and `subtitle` (for keeping similar scenarios grouped together in the model-check report)
+* an optional `id` (that allows for the scenario to be referenced in a `scenario_group` or `view_group` definition)
+
+<details>
+<summary>Click to reveal examples</summary>
+
+<br>
+
+* A scenario that includes a single input at a specific value:
+  ```yaml
+  - scenario
+      title: Input A
+      subtitle: at medium growth
+      with: Input A
+      at: 50
+  ```
+
+* A scenario that includes a single input at its defined extreme (minimum or maximum) value:
+  ```yaml
+  - scenario
+      title: Input A
+      subtitle: at maximum
+      with: Input A
+      at: max
+  ```
+
+* A scenario that includes multiple input values set at the same time:
+  ```yaml
+  - scenario
+      title: Inputs A+B
+      subtitle: at medium growth
+      with:
+        - input: Input A
+          at: 50
+        - input: Input B
+          at: 20
+  ```
+
+* A "baseline" scenario that sets all inputs to their default values:
+  ```yaml
+  - scenario
+      title: All inputs
+      subtitle: at default
+      with_inputs: all
+      at: default
+  ```
+
+* A special "matrix" preset that will generate comparisons for each input variable at its minimum, and again at its maximum:
+  ```yaml
+  - scenario:
+      preset: matrix
+  ```
+
+</details>
+
+#### Scenario Groups
+
+TODO: This section is under construction.  See "More Examples" below for a link to an example of scenario groups.
+
+#### Views and View Groups
+
+TODO: This section is under construction.  See "More Examples" below for a link to an example of view groups.
 
 #### More Examples
 
