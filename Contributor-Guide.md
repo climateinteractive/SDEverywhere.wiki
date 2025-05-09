@@ -16,11 +16,11 @@ Developing SDEverywhere on macOS requires the free [Xcode](https://itunes.apple.
 
 ### Install Node.js
 
-Install [Node.js](https://nodejs.org/) version 14 or later. This will also install the `npm` Node Package Manager.
+Install [Node.js](https://nodejs.org/) version 20 or later. This will also install the `npm` Node Package Manager.
 
 ### Clone the repos
 
-Clone the `SDEverywhere` and `antlr4-vensim` repos in a project directory of your choice using either `git` on the command line or Sourcetree (see below).
+Clone the `SDEverywhere` and `antlr4-vensim` repos in a project directory of your choice using either `git` on the command line or in a Git client app (e.g., GitHub Desktop, SourceTree).
 
 _If you are using command-line Git_, clone each repo and track the `main` branch, substituting your project directory name for "{project directory}".
 
@@ -32,24 +32,6 @@ cd ..
 git clone https://github.com/climateinteractive/SDEverywhere
 cd SDEverywhere
 ```
-
-_If you are using Sourcetree_, do File > New > Clone from URL. Fill in the form as follows, substituting your project directory name for "{project directory}".
-
-| Prompt           | Contents                                                |
-| ---------------- | ------------------------------------------------------- |
-| Source URL       | https://github.com/climateinteractive/antlr4-vensim.git |
-| Destination Path | {project directory}/antlr4-vensim                       |
-| Name             | antlr4-vensim                                           |
-
-Then do the same for SDEverywhere.
-
-| Prompt           | Contents                                               |
-| ---------------- | ------------------------------------------------------ |
-| Source URL       | https://github.com/climateinteractive/SDEverywhere.git |
-| Destination Path | {project directory}/SDEverywhere                       |
-| Name             | SDEverywhere                                           |
-
-Track the `main` branch for both repos in Sourcetree by opening "origin" under Remotes in the sidebar, and then double-clicking `main`. Click the Checkout button.
 
 When running SDEverywhere in development, you can also link the local version of `antlr4-vensim` by adding the following to `package.json`:
 
