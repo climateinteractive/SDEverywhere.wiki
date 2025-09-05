@@ -35,6 +35,7 @@ The following models are included as samples and test cases for various Vensim f
 | -------------- | -------------------------------------------------------------------------------------- |
 | active_initial | ACTIVE INITIAL function                                                                |
 | allocate       | ALLOCATE AVAILABLE function                                                            |
+| allocate_ptype | priority curve types for allocation functions                                          |
 | arrays_cname   | 1-D and 2-D arrays with a variety of subscript references using C language var names   |
 | arrays_varname | 1-D and 2-D arrays with a variety of subscript references using Vensim var names       |
 | comments       | Range, units, and documentation removal                                                |
