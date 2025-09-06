@@ -1,4 +1,5 @@
 The following table lists the Vensim functions that are currently supported by SDEverywhere.
+(If you are a Stella user, refer to the [[Supported XMILE and Stella Functions]] page.)
 
 Notes:
 * This is a subset of the full [list of Vensim functions](https://www.vensim.com/documentation/22300.html) that can be found in the Vensim help documentation.
