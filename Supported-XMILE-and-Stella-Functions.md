@@ -1,4 +1,5 @@
-The following table lists the XMILE and Stella functions that are currently supported by SDEverywhere.  (If you are a Vensim user, refer to the [[Supported Vensim Functions]] page.)
+The following table lists the XMILE and Stella functions that are currently supported by SDEverywhere.
+(If you are a Vensim user, refer to the [[Supported Vensim Functions]] page.)
 
 Notes:
 * This comprises the full [list of Stella built-in functions](https://iseesystems.com/resources/help/v4/default.htm#08-Reference/07-Builtins/Overview_Builtins.htm%3FTocPath%3DReference%7CBuiltins%2520and%2520Operators%7C_____0) that can be found in the Stella help documentation.
@@ -11,22 +12,22 @@ Notes:
 | Function        | C   | JS  | Notes |
 | --------------- | --- | --- | ----- |
 | ***XMILE [Mathematical Functions](https://docs.oasis-open.org/xmile/xmile/v1.0/os/xmile-v1.0-os.html#_Toc439926072) (section 3.5.1)*** | | | |
-| ABS             | :x: | :x: |       |
-| ARCCOS          | :x: | :x: |       |
-| ARCSIN          | :x: | :x: |       |
-| ARCTAN          | :x: | :x: |       |
-| COS             | :x: | :x: |       |
-| EXP             | :x: | :x: |       |
+| ABS             | :white_check_mark: | :white_check_mark: |       |
+| ARCCOS          | :white_check_mark: | :white_check_mark: |       |
+| ARCSIN          | :white_check_mark: | :white_check_mark: |       |
+| ARCTAN          | :white_check_mark: | :white_check_mark: |       |
+| COS             | :white_check_mark: | :white_check_mark: |       |
+| EXP             | :white_check_mark: | :white_check_mark: |       |
 | INF             | :x: | :x: |       |
-| INT             | :x: | :x: |       |
-| LN              | :x: | :x: |       |
+| INT             | :white_check_mark: | :white_check_mark: |       |
+| LN              | :white_check_mark: | :white_check_mark: |       |
 | LOG10           | :x: | :x: |       |
-| MAX             | :x: | :x: |       |
-| MIN             | :x: | :x: |       |
+| MAX             | :white_check_mark: | :white_check_mark: |       |
+| MIN             | :white_check_mark: | :white_check_mark: |       |
 | PI              | :x: | :x: |       |
-| SIN             | :x: | :x: |       |
-| SQRT            | :x: | :x: |       |
-| TAN             | :x: | :x: |       |
+| SIN             | :white_check_mark: | :white_check_mark: |       |
+| SQRT            | :white_check_mark: | :white_check_mark: |       |
+| TAN             | :white_check_mark: | :white_check_mark: |       |
 | |
 | ***XMILE [Statistical Functions](http://docs.oasis-open.org/xmile/xmile/v1.0/os/xmile-v1.0-os.html#_Toc439926073) (section 3.5.2)*** | | | |
 | EXPRND          | :x: | :x: |       |
@@ -37,29 +38,29 @@ Notes:
 | |
 | ***XMILE [Delay Functions](http://docs.oasis-open.org/xmile/xmile/v1.0/os/xmile-v1.0-os.html#_Toc439926074) (section 3.5.3)*** | | | |
 | DELAY           | :x: | :x: |       |
-| DELAY1          | :x: | :x: |       |
-| DELAY3          | :x: | :x: |       |
+| DELAY1          | :white_check_mark: | :white_check_mark: |       |
+| DELAY3          | :white_check_mark: | :white_check_mark: |       |
 | DELAYN          | :x: | :x: |       |
 | FORCST          | :x: | :x: |       |
-| SMTH1           | :x: | :x: |       |
-| SMTH3           | :x: | :x: |       |
+| SMTH1           | :white_check_mark: | :white_check_mark: |       |
+| SMTH3           | :white_check_mark: | :white_check_mark: |       |
 | SMTHN           | :x: | :x: |       |
-| TREND           | :x: | :x: |       |
+| TREND           | :white_check_mark: | :white_check_mark: |       |
 | |
 | ***XMILE [Test Input Functions](http://docs.oasis-open.org/xmile/xmile/v1.0/os/xmile-v1.0-os.html#_Toc439926075) (section 3.5.4)*** | | | |
 | PULSE           | :x: | :x: |       |
-| RAMP            | :x: | :x: |       |
-| STEP            | :x: | :x: |       |
+| RAMP            | :white_check_mark: | :white_check_mark: |       |
+| STEP            | :white_check_mark: | :white_check_mark: |       |
 | |
 | ***XMILE [Time Functions](http://docs.oasis-open.org/xmile/xmile/v1.0/os/xmile-v1.0-os.html#_Toc439926076) (section 3.5.5)*** | | | |
-| DT              | :x: | :x: |       |
-| STARTTIME       | :x: | :x: |       |
-| STOPTIME        | :x: | :x: |       |
-| TIME            | :x: | :x: |       |
+| DT              | :white_check_mark: | :white_check_mark: |       |
+| STARTTIME       | :white_check_mark: | :white_check_mark: |       |
+| STOPTIME        | :white_check_mark: | :white_check_mark: |       |
+| TIME            | :white_check_mark: | :white_check_mark: |       |
 | |
 | ***XMILE [Miscellaneous Functions](http://docs.oasis-open.org/xmile/xmile/v1.0/os/xmile-v1.0-os.html#_Toc439926077) (section 3.5.6)*** | | | |
-| IF THEN ELSE    | :x: | :x: |       |
-| INIT            | :x: | :x: |       |
+| IF THEN ELSE    | :white_check_mark: | :white_check_mark: |       |
+| INIT            | :white_check_mark: | :white_check_mark: |       |
 | PREVIOUS        | :x: | :x: |       |
 | SELF            | :x: | :x: |       |
 | |
@@ -70,7 +71,7 @@ Notes:
 | RANK(array)     | :x: | :x: |       |
 | SIZE(array)     | :x: | :x: |       |
 | STDDEV(array)   | :x: | :x: |       |
-| SUM(array)      | :x: | :x: |       |
+| SUM(array)      | :white_check_mark: | :white_check_mark: |       |
 | |
 | ***Stella [Built-in Functions](https://iseesystems.com/resources/help/v1-2/Content/08-Reference/07-Builtins/Overview_Builtins.htm)*** | | | |
 | AGECOUNT        | :x: | :x: |       |
@@ -108,9 +109,9 @@ Notes:
 | ISNAN           | :x: | :x: |       |
 | LOGISTIC        | :x: | :x: |       |
 | LOGISTICBOUNT   | :x: | :x: |       |
-| LOOKUP          | :x: | :x: |       |
+| LOOKUP          | :white_check_mark: | :white_check_mark: |       |
 | LOOKUPAREA      | :x: | :x: |       |
-| LOOKUPINV       | :x: | :x: |       |
+| LOOKUPINV       | :white_check_mark: | :white_check_mark: |       |
 | LOOKUPMAX       | :x: | :x: |       |
 | LOOKUPMEAN      | :x: | :x: |       |
 | LOOKUPMIN       | :x: | :x: |       |
@@ -125,7 +126,7 @@ Notes:
 | NEGBINOMIAL     | :x: | :x: |       |
 | NORMALCDF       | :x: | :x: |       |
 | NORMALPINK      | :x: | :x: |       |
-| NPV             | :x: | :x: |       |
+| NPV             | :white_check_mark: | :white_check_mark: |       |
 | OSTATE          | :x: | :x: |       |
 | PARETO          | :x: | :x: |       |
 | PATHSCORE       | :x: | :x: |       |
