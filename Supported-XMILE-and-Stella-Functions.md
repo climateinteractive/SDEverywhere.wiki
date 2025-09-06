@@ -1,4 +1,4 @@
-The following table lists the XMILE and Stella functions that are currently supported by SDEverywhere.
+The following table lists the XMILE and Stella functions that are currently supported by SDEverywhere.  (If you are a Vensim user, refer to the [[Supported Vensim Functions]] page.)
 
 Notes:
 * This comprises the full [list of Stella built-in functions](https://iseesystems.com/resources/help/v4/default.htm#08-Reference/07-Builtins/Overview_Builtins.htm%3FTocPath%3DReference%7CBuiltins%2520and%2520Operators%7C_____0) that can be found in the Stella help documentation.
