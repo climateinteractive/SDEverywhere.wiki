@@ -391,9 +391,14 @@ By default, the first non-green square will be selected.
 You can hover over any square to see a full behavior-over-time graph and other details for that variable.
 You can also click any square to select it.
 
-Keyboard controls:
+#### Keyboard controls
+
 * Press the Right Arrow key to select the next non-green square.
 * Press the Left Arrow key to select the previous non-green square.
 * Press the Home key (Fn+Left Arrow on macOS) to select the first non-green square.
 * Press the End key (Fn+Right Arrow on macOS) to select the last non-green square.
 * Press the "N" key to select the next non-green square associated with an "output" variable.
+
+#### Screenshots
+
+<img width="600" alt="Image" src="https://github.com/user-attachments/assets/445f6bac-24d5-498a-80f2-f81b85759718" />
