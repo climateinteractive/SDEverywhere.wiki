@@ -3,6 +3,7 @@ On this page:
 * [Overview](#overview)
 * [Defining Checks and Comparisons](#defining-checks-and-comparisons)
 * [Measuring Performance](#measuring-performance)
+* [Tracing Model Equations](#tracing-model-equations)
 
 ## Overview
 
@@ -351,3 +352,48 @@ Click on the "Run" button a few times to get a sense of how the run times compar
 
 The heat map display is useful for seeing the average time and distribution of outlying samples.
 To ensure consistent results, it is recommended to run performance tests when your computer is "quiet" (idle).
+
+---
+
+## Tracing Model Equations
+
+You may encounter situations in which your SDEverywhere-generated model produces results that differ from your expectations.  For example:
+* Your generated model produces different results than Vensim.  This can happen when:
+   * Your sliders are defined in `inputs.csv` with different default values than those in your `.mdl` file.
+   * Or, you've stumbled upon an issue where SDEverywhere has different behavior than Vensim (due to a bug or some known limitation).
+* Your generated model produces results that fail under certain scenarios (as defined in your check tests).
+
+For these situations, there is a model-check feature called "Trace View" that can help you diagnose model behavior for each variable and time step.
+Trace View supports the following kinds of comparisons:
+* Compare how two model versions behave for a given scenario.
+* Compare how a model version behaves for one scenario versus another scenario.
+* Compare how a model version differs from Vensim outputs (provided in a `.dat` file).
+
+There are a few ways to enter Trace View:
+* Press the "T" key from any of the home/summary views.
+* Right-click on a model check test scenario and select "Open Scenario in Trace View".
+* Right-click on a model comparison scenario and select "Open Scenario in Trace View".
+
+When you open Trace View, by default it runs the model(s) and compares them for the selected scenarios.
+You can use the dropdown selectors to change the source (i.e., the model or `.dat` file being compared) or the scenario being tested.
+When the run completes, Trace View will show every variable for which a non-zero difference was detected.
+
+Each square represents the value of that variable at a given time step.
+* A green square indicates that the two sources produced identical values at that time step.
+* A yellow square indicates that the two sources produced different values (greater than zero but less than the defined threshold) at that time step.
+* A red square indicates that the two sources produced different values (greater than or equal to the defined threshold) at that time step.
+
+Note that variables are grouped and sorted according to the order that they are evaluated in the generated model.
+Variables that are lower on the page depend on variables that are higher on the page.
+This ordering can help you pinpoint for which variable and time step the two models begin to produce differing values.
+
+By default, the first non-green square will be selected.
+You can hover over any square to see a full behavior-over-time graph and other details for that variable.
+You can also click any square to select it.
+
+Keyboard controls:
+* Press the Right Arrow key to select the next non-green square.
+* Press the Left Arrow key to select the previous non-green square.
+* Press the Home key (Fn+Left Arrow on macOS) to select the first non-green square.
+* Press the End key (Fn+Right Arrow on macOS) to select the last non-green square.
+* Press the "N" key to select the next non-green square associated with an "output" variable.
