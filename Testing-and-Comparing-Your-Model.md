@@ -380,8 +380,8 @@ When the run completes, Trace View will show every variable for which a non-zero
 
 Each square represents the value of that variable at a given time step.
 * A green square indicates that the two sources produced identical values at that time step.
-* A yellow square indicates that the two sources produced different values (greater than zero but less than the defined threshold) at that time step.
-* A red square indicates that the two sources produced different values (greater than or equal to the defined threshold) at that time step.
+* A yellow square indicates that the two sources produced _slightly_ different values (greater than zero but less than the defined threshold) at that time step.
+* A red square indicates that the two sources produced _significantly_ different values (greater than or equal to the defined threshold) at that time step.
 
 Note that variables are grouped and sorted according to the order that they are evaluated in the generated model.
 Variables that are lower on the page depend on variables that are higher on the page.
