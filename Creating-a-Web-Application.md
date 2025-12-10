@@ -114,7 +114,7 @@ You can deploy your web application (and/or the model-check report) by uploading
 👉 There are many different website hosting services, some of which are completely free.
 Which one is right for you depends on your project and your goals.
 Here is a non-exhaustive list of hosting options for you to consider:
-* [GitHub Pages](https://pages.github.com/) is free and easy to configure if your project is already hosted on GitHub
+* [GitHub Pages](https://pages.github.com/) is free and easy to configure if your project is already hosted on GitHub (see [Deploying to GitHub Pages](#deploying-to-github-pages) section below for detailed instructions)
 * [GitLab Pages](https://docs.gitlab.com/ee/user/project/pages/) is similarly free and easy to configure if your project is already hosted on GitLab (see this [complete example](https://gricad-gitlab.univ-grenoble-alpes.fr/sarribol/sdeverywhere-sir-gitlab-page) that uses GitLab's CI and Pages features to host an SDEverywhere-generated web app)
 * [Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html) offers a generous free tier
 * [Vercel](https://vercel.com/), [Netlify](https://www.netlify.com/), and other similar services offer free and paid options
@@ -124,7 +124,73 @@ Here is a non-exhaustive list of hosting options for you to consider:
 Using CI, you can have machines automatically build, test, and deploy your project every time you push a change to your Git repository.
 This makes your build and QA process easier, more reliable, and less dependent on error-prone and manual build/deployment steps.
 A good default choice is [GitHub Actions](https://github.com/features/actions), especially if your project is already hosted on GitHub (or [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) if your project is hosted on GitLab).
-You can check out the [build.yaml](https://github.com/climateinteractive/SDEverywhere/blob/main/.github/workflows/build.yaml) file that we use to configure GitHub Actions for the SDEverywhere project, which runs every time we push a change to the repository.
+You can check out the [build.yaml](https://github.com/climateinteractive/SDEverywhere/blob/main/examples/template-svelte/.github/workflows/build.yaml) file from the Svelte template for an example.
+
+### Deploying to GitHub Pages
+
+#### Step 1: Create a new SDEverywhere project
+
+1. Open Terminal
+1. Create a new folder (type `mkdir sde-test` and press Enter)
+1. _Optional: If you already have an mdl file, copy it to `sde-test/model/{YOURMODEL}.mdl` (if you don't have an mdl file, the `create` script will set you up with a simple "SIR" model by default)_
+1. "cd" to the new folder (type `cd sde-test` and press Enter)
+1. Type the following and press Enter: `npm create @sdeverywhere@latest -- --template svelte`
+1. Answer the questions (press Enter key to choose default response for each)
+
+#### Step 2: Add your project to GitHub Desktop
+
+1. Open GitHub Desktop
+1. File > Add Local Repository...
+1. Click "Choose..." then select the folder you created above
+1. Click the blue "Add Repository" button
+
+#### Step 3: Publish your project to GitHub
+
+1. Open GitHub Desktop
+1. In the lower left corner, set commit message to "initial commit"
+1. Click the blue "Commit" button
+1. In the top bar, click "Publish repository" button
+1. Make sure the "Keep this code private" checkbox is UNCHECKED (if you have a free personal GitHub account, you can only publish to GitHub Pages if the repository is public, so this needs to be unchecked)
+1. Click the blue "Publish Repository" button
+1. Click the "View on GitHub" button
+1. Go to the Actions tab (`https://github.com/{USER}/{REPO}/actions`)
+1. Wait for the build to complete (it should only take about 30-40 seconds)
+1. If all went well, you should see a green checkmark next to your build
+
+#### Step 4: Enable GitHub Pages for your repository
+
+1. In your browser, return to your repository page on GitHub
+1. Go to the Settings tab (`https://github.com/{USER}/{REPO}/settings`)
+1. In the sidebar (under "Code and automation"), select "Pages"
+1. Under "Build and deployment", change "Source" to "GitHub Actions"
+1. Lower on the page, make sure the "Enforce HTTPS" checkbox is checked
+
+#### Step 5: Configure SDEverywhere to deploy to GitHub Pages
+
+NOTE: The `sde.config.js` file will only include the `deployPlugin` step if you configure the `deployBaseUrl` variable at the top of the file.
+See the comments above that variable for more instructions.
+If you skip this step, you can still develop and test your project locally, but your project will not be published to a website (using GitHub Pages).
+
+1. Open GitHub Desktop
+1. Click "Open in Visual Studio Code" button (or open the project folder in your favorite editor)
+1. Open `sde.config.js`
+1. Set `deployBaseUrl` according to the instructions
+1. Save `sde.config.js`
+1. Go back to GitHub Desktop
+1. In the lower left corner, set commit message to "update deployBaseUrl"
+1. Click the blue "Commit" button
+1. In the top bar, click "Push origin"
+1. Click the "View on GitHub" button
+1. Go to the Actions tab (`https://github.com/{USER}/{REPO}/actions`)
+1. Wait for the build to complete (it should only take about 30-40 seconds)
+1. If all went well, you should see a green checkmark next to your build
+
+#### Step 6: View your website
+
+1. Open your browser
+1. Go to `https://{USER}.github.io/{REPO}`
+1. You should see a page with a link to the "Latest production app" and a listing of available branch builds
+1. If you got this far, congratulations! :tada:
 
 ## Testing and Comparing
 
