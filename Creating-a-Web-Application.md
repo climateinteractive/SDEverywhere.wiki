@@ -128,6 +128,8 @@ You can check out the [build.yaml](https://github.com/climateinteractive/SDEvery
 
 ### Deploying to GitHub Pages
 
+This section includes complete instructions for creating an SDEverywhere project from scratch and deploying it to a website (hosted on GitHub Pages).
+
 #### Step 1: Create a new SDEverywhere project
 
 1. Open Terminal
