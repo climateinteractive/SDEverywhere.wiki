@@ -20,7 +20,7 @@ If you are new to software development, we highly recommend installing the follo
 It is recommended that you develop your Vensim model and web application code together in the same Git repository.
 This makes it easy to track history and ensure that changes to your model will work with your application, and vice versa.
 
-If you use the `create` script as described in the ["Quick Start"](https://github.com/climateinteractive/SDEverywhere) instructions, it will create directories and files that match the recommended directory structure:
+If you use the `create` script as described in the ["Quick Start"](https://github.com/climateinteractive/SDEverywhere?tab=readme-ov-file#quick-start) instructions, it will create directories and files that match the recommended directory structure:
 
 ```
 {my-project}/
