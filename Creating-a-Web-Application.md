@@ -67,9 +67,9 @@ No matter which framework you choose, you should be able to build on top of the 
 
 When developing a web application, it is important to have a local development environment that allows for rapid iteration.
 
-The default project template created by the "Quick Start" instructions includes a `dev` script.
-When you run `npm run dev`, it uses the `sde dev` command (from the `@sdeverywhere/cli` package) to launch a local development environment on your computer.
-It will start a builder process that rebuilds your app and runs QA checks against your model any time you save changes to your `mdl` file.
+The default project template created by the "Quick Start" instructions includes a `dev` script that helps setup a local development environment.
+When you run the script using `npm run dev`, it uses the `sde dev` command (from the `@sdeverywhere/cli` package) to start a "builder process" and sets up a web server on your computer that helps you with development.
+The builder process rebuilds your app and runs QA checks against your model any time you save changes to your `mdl` file.
 You can leave the builder running while developing your model in Vensim.
 The app and model-check tabs in your browser will refresh automatically whenever you save changes in Vensim or make edits to your application code.
 
