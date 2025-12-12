@@ -136,7 +136,7 @@ This section includes complete instructions for creating an SDEverywhere project
 1. Create a new folder (type `mkdir sde-test` and press Enter)
 1. _Optional: If you already have an mdl file, copy it to `sde-test/model/{YOURMODEL}.mdl` (if you don't have an mdl file, the `create` script will set you up with a simple "SIR" model by default)_
 1. "cd" to the new folder (type `cd sde-test` and press Enter)
-1. Type the following and press Enter: `npm create @sdeverywhere@latest -- --template svelte`
+1. Type the following and press Enter: `npm create @sdeverywhere@latest`
 1. Answer the questions (press Enter key to choose default response for each)
 
 #### Step 2: Add your project to GitHub Desktop
