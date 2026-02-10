@@ -6,6 +6,7 @@
 * [[Integrating a Model into a Native Application]]
 * [[Testing and Comparing Your Model]]
 * [[Supported Vensim Functions]]
+* [[Supported XMILE and Stella Functions]]
 
 ## Documentation for contributors
 
