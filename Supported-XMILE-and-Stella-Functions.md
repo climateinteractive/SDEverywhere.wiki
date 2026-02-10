@@ -37,7 +37,7 @@ Notes:
 | RANDOM          | :x: | :x: |       |
 | |
 | ***XMILE [Delay Functions](http://docs.oasis-open.org/xmile/xmile/v1.0/os/xmile-v1.0-os.html#_Toc439926074) (section 3.5.3)*** | | | |
-| DELAY           | :x: | :x: |       |
+| DELAY           | :white_check_mark: | :white_check_mark: |       |
 | DELAY1          | :white_check_mark: | :white_check_mark: |       |
 | DELAY3          | :white_check_mark: | :white_check_mark: |       |
 | DELAYN          | :x: | :x: |       |
