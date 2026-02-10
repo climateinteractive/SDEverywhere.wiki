@@ -69,7 +69,7 @@ Notes:
 | MEAN(array)     | :x: | :x: |       |
 | MIN(array)      | :x: | :x: |       |
 | RANK(array)     | :x: | :x: |       |
-| SIZE(array)     | :x: | :x: |       |
+| SIZE(array)     | :white_check_mark: | :white_check_mark: |       |
 | STDDEV(array)   | :x: | :x: |       |
 | SUM(array)      | :white_check_mark: | :white_check_mark: |       |
 | |
