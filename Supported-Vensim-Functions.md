@@ -12,7 +12,7 @@ Notes:
 | -------- | - | -- | ----- |
 | [ABS](https://www.vensim.com/documentation/fn_abs.html) | :white_check_mark: | :white_check_mark:
 | [ACTIVE INITIAL](https://www.vensim.com/documentation/fn_active_initial.html) | :white_check_mark: | :white_check_mark:
-| [ALLOCATE AVAILABLE](https://www.vensim.com/documentation/fn_allocate_available.html) | :white_check_mark: | :x: | See [caveats](https://github.com/climateinteractive/SDEverywhere/issues/100#issuecomment-908599586) for SDEverywhere's implementation of this function
+| [ALLOCATE AVAILABLE](https://www.vensim.com/documentation/fn_allocate_available.html) | :white_check_mark: | :x: | See [caveats](https://github.com/climateinteractive/SDEverywhere/issues/100#issuecomment-908599586) for SDEverywhere's implementation of this function.
 | [ARCCOS](https://www.vensim.com/documentation/fn_arccos.html) | :white_check_mark: | :white_check_mark:
 | [ARCSIN](https://www.vensim.com/documentation/fn_arcsin.html) | :white_check_mark: | :white_check_mark:
 | [ARCTAN](https://www.vensim.com/documentation/fn_arctan.html) | :white_check_mark: | :white_check_mark:
