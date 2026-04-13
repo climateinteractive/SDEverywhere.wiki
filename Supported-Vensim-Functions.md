@@ -32,6 +32,9 @@ Notes:
 | [GET DIRECT DATA](https://www.vensim.com/documentation/fn_get_direct_data.html) | :white_check_mark: | :white_check_mark:
 | [GET DIRECT LOOKUPS](https://www.vensim.com/documentation/fn_get_direct_lookups.html) | :white_check_mark: | :white_check_mark:
 | [GET DIRECT SUBSCRIPT](https://www.vensim.com/documentation/fn_get_direct_subscript.html) | :warning: | :warning: | Currently only `csv` files are supported for this function (no `xlsx` support yet).
+| [GET XLS CONSTANTS](https://www.vensim.com/documentation/fn_get_direct_constants.html) | :white_check_mark: | :white_check_mark: | This is treated as synonymous with `GET DIRECT CONSTANTS`; see [#402](https://github.com/climateinteractive/SDEverywhere/issues/402).
+| [GET XLS DATA](https://www.vensim.com/documentation/fn_get_direct_data.html) | :white_check_mark: | :white_check_mark: | This is treated as synonymous with `GET DIRECT DATA`; see [#402](https://github.com/climateinteractive/SDEverywhere/issues/402).
+| [GET XLS LOOKUPS](https://www.vensim.com/documentation/fn_get_direct_lookups.html) | :white_check_mark: | :white_check_mark: | This is treated as synonymous with `GET DIRECT LOOKUPS`; see [#402](https://github.com/climateinteractive/SDEverywhere/issues/402).
 | [IF THEN ELSE](https://www.vensim.com/documentation/fn_if_then_else.html) | :white_check_mark: | :white_check_mark:
 | [INITIAL](https://www.vensim.com/documentation/fn_initial.html) | :white_check_mark: | :white_check_mark:
 | [INTEG](https://www.vensim.com/documentation/fn_integ.html) | :white_check_mark: | :white_check_mark:
