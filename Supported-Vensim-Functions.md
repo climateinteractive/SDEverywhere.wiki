@@ -23,9 +23,11 @@ Notes:
 | [DELAY3](https://www.vensim.com/documentation/fn_delay3.html) | :white_check_mark: | :white_check_mark:
 | [DELAY3I](https://www.vensim.com/documentation/fn_delay3.html) | :white_check_mark: | :white_check_mark:
 | [DELAY FIXED](https://www.vensim.com/documentation/fn_delay_fixed.html) | :white_check_mark: | :x:
+| [DEMAND AT PRICE](https://www.vensim.com/documentation/fn_demand_at_price.html) | :white_check_mark: | :x: | See [#840](https://github.com/climateinteractive/SDEverywhere/pull/840) for details.
 | [DEPRECIATE STRAIGHTLINE](https://www.vensim.com/documentation/fn_depreciate_straightline.html) | :warning: | :x: | The `fisc` (fiscal period) argument is [not currently supported](https://github.com/climateinteractive/SDEverywhere/pull/264).
 | [ELMCOUNT](https://www.vensim.com/documentation/fn_elmcount.html) | :white_check_mark: | :white_check_mark:
 | [EXP](https://www.vensim.com/documentation/fn_exp.html) | :white_check_mark: | :white_check_mark:
+| [FIND MARKET PRICE](https://www.vensim.com/documentation/fn_find_market_price.html) | :white_check_mark: | :x: | See [#840](https://github.com/climateinteractive/SDEverywhere/pull/840) for details.
 | [GAME](https://www.vensim.com/documentation/fn_game.html) | :white_check_mark: | :white_check_mark: | Full support for the `GAME` function was added in August 2024.<br>See [#483](https://github.com/climateinteractive/SDEverywhere/issues/483) for more details.
 | [GAMMA LN](https://www.vensim.com/documentation/fn_gamma_ln.html) | :white_check_mark: | :x:
 | [GET DATA BETWEEN TIMES](https://www.vensim.com/documentation/fn_get_data_between_times.html) | :white_check_mark: | :white_check_mark:
@@ -61,6 +63,7 @@ Notes:
 | [SMOOTH3I](https://www.vensim.com/documentation/fn_smooth3.html) | :white_check_mark: | :white_check_mark:
 | [SQRT](https://www.vensim.com/documentation/fn_sqrt.html) | :white_check_mark: | :white_check_mark:
 | [STEP](https://www.vensim.com/documentation/fn_step.html) | :white_check_mark: | :white_check_mark:
+| [SUPPLY AT PRICE](https://www.vensim.com/documentation/fn_supply_at_price.html) | :white_check_mark: | :x: | See [#840](https://github.com/climateinteractive/SDEverywhere/pull/840) for details.
 | [TAN](https://www.vensim.com/documentation/fn_tan.html) | :white_check_mark: | :white_check_mark:
 | [TREND](https://www.vensim.com/documentation/fn_trend.html) | :white_check_mark: | :white_check_mark:
 | [VECTOR ELM MAP](https://www.vensim.com/documentation/fn_vector_elm_map.html) | :white_check_mark: | :white_check_mark:
