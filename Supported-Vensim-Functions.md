@@ -42,6 +42,7 @@ Notes:
 | [INITIAL](https://www.vensim.com/documentation/fn_initial.html) | :white_check_mark: | :white_check_mark:
 | [INTEG](https://www.vensim.com/documentation/fn_integ.html) | :white_check_mark: | :white_check_mark:
 | [INTEGER](https://www.vensim.com/documentation/fn_integer.html) | :white_check_mark: | :white_check_mark:
+| [INVERT MATRIX](https://vensim.com/documentation/fn_invert_matrix.html) | :white_check_mark: | :white_check_mark:
 | [LN](https://www.vensim.com/documentation/fn_ln.html) | :white_check_mark: | :white_check_mark:
 | [LOOKUP BACKWARD](https://www.vensim.com/documentation/fn_lookup_backward.html) | :white_check_mark: | :white_check_mark:
 | [LOOKUP FORWARD](https://www.vensim.com/documentation/fn_lookup_forward.html) | :white_check_mark: | :white_check_mark:
